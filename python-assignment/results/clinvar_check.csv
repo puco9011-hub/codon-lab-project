@@ -1,0 +1,9 @@
+gene,hgvs_c,protein_change,original_codon,amino_acid,original_codon_risk,min_risk_among_synonymous,safer_codon_examples,avoidable_by_codon_choice,condition,source
+CFTR,c.1624G>T,p.Gly542Ter,GGA,G,1,0,GGC; GGG; GGT,yes,Cystic fibrosis,ClinVar NM_000492.4
+CFTR,c.1657C>T,p.Arg553Ter,CGA,R,1,0,AGG; CGC; CGG; CGT,yes,Cystic fibrosis,ClinVar NM_000492.4
+CFTR,c.3484C>T,p.Arg1162Ter,CGA,R,1,0,AGG; CGC; CGG; CGT,yes,Cystic fibrosis,ClinVar NM_000492.4
+CFTR,c.1397C>G,p.Ser466Ter,TCA,S,2,0,AGC; AGT; TCC; TCG; TCT,yes,Cystic fibrosis,ClinVar NM_000492.4
+CFTR,c.3846G>A,p.Trp1282Ter,TGG,W,2,2,,no,Cystic fibrosis,ClinVar NM_000492.4
+CFTR,c.647G>A,p.Trp216Ter,TGG,W,2,2,,no,Cystic fibrosis,ClinVar NM_000492.4
+HBB,c.118C>T,p.Gln40Ter,CAG,Q,1,1,,no,Beta-zero thalassemia,ClinVar NM_000518.5
+HBB,c.394C>T,p.Gln132Ter,CAG,Q,1,1,,no,Beta thalassemia,ClinVar NM_000518.5

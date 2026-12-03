@@ -1,0 +1,872 @@
+{
+  "default_peptide": "MAGRL",
+  "codons": [
+    {
+      "amino_acid": "A",
+      "codon": "GCA",
+      "nonsense_risk": 0,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 3,
+      "missense_count": 6
+    },
+    {
+      "amino_acid": "A",
+      "codon": "GCC",
+      "nonsense_risk": 0,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 3,
+      "missense_count": 6
+    },
+    {
+      "amino_acid": "A",
+      "codon": "GCG",
+      "nonsense_risk": 0,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 3,
+      "missense_count": 6
+    },
+    {
+      "amino_acid": "A",
+      "codon": "GCT",
+      "nonsense_risk": 0,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 3,
+      "missense_count": 6
+    },
+    {
+      "amino_acid": "C",
+      "codon": "TGC",
+      "nonsense_risk": 1,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 1,
+      "missense_count": 7
+    },
+    {
+      "amino_acid": "C",
+      "codon": "TGT",
+      "nonsense_risk": 1,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 1,
+      "missense_count": 7
+    },
+    {
+      "amino_acid": "D",
+      "codon": "GAC",
+      "nonsense_risk": 0,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 1,
+      "missense_count": 8
+    },
+    {
+      "amino_acid": "D",
+      "codon": "GAT",
+      "nonsense_risk": 0,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 1,
+      "missense_count": 8
+    },
+    {
+      "amino_acid": "E",
+      "codon": "GAA",
+      "nonsense_risk": 1,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 1,
+      "missense_count": 7
+    },
+    {
+      "amino_acid": "E",
+      "codon": "GAG",
+      "nonsense_risk": 1,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 1,
+      "missense_count": 7
+    },
+    {
+      "amino_acid": "F",
+      "codon": "TTC",
+      "nonsense_risk": 0,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 1,
+      "missense_count": 8
+    },
+    {
+      "amino_acid": "F",
+      "codon": "TTT",
+      "nonsense_risk": 0,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 1,
+      "missense_count": 8
+    },
+    {
+      "amino_acid": "G",
+      "codon": "GGA",
+      "nonsense_risk": 1,
+      "is_min_risk_for_aa": false,
+      "synonymous_count": 3,
+      "missense_count": 5
+    },
+    {
+      "amino_acid": "G",
+      "codon": "GGC",
+      "nonsense_risk": 0,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 3,
+      "missense_count": 6
+    },
+    {
+      "amino_acid": "G",
+      "codon": "GGG",
+      "nonsense_risk": 0,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 3,
+      "missense_count": 6
+    },
+    {
+      "amino_acid": "G",
+      "codon": "GGT",
+      "nonsense_risk": 0,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 3,
+      "missense_count": 6
+    },
+    {
+      "amino_acid": "H",
+      "codon": "CAC",
+      "nonsense_risk": 0,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 1,
+      "missense_count": 8
+    },
+    {
+      "amino_acid": "H",
+      "codon": "CAT",
+      "nonsense_risk": 0,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 1,
+      "missense_count": 8
+    },
+    {
+      "amino_acid": "I",
+      "codon": "ATA",
+      "nonsense_risk": 0,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 2,
+      "missense_count": 7
+    },
+    {
+      "amino_acid": "I",
+      "codon": "ATC",
+      "nonsense_risk": 0,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 2,
+      "missense_count": 7
+    },
+    {
+      "amino_acid": "I",
+      "codon": "ATT",
+      "nonsense_risk": 0,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 2,
+      "missense_count": 7
+    },
+    {
+      "amino_acid": "K",
+      "codon": "AAA",
+      "nonsense_risk": 1,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 1,
+      "missense_count": 7
+    },
+    {
+      "amino_acid": "K",
+      "codon": "AAG",
+      "nonsense_risk": 1,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 1,
+      "missense_count": 7
+    },
+    {
+      "amino_acid": "L",
+      "codon": "CTA",
+      "nonsense_risk": 0,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 4,
+      "missense_count": 5
+    },
+    {
+      "amino_acid": "L",
+      "codon": "CTC",
+      "nonsense_risk": 0,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 3,
+      "missense_count": 6
+    },
+    {
+      "amino_acid": "L",
+      "codon": "CTG",
+      "nonsense_risk": 0,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 4,
+      "missense_count": 5
+    },
+    {
+      "amino_acid": "L",
+      "codon": "CTT",
+      "nonsense_risk": 0,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 3,
+      "missense_count": 6
+    },
+    {
+      "amino_acid": "L",
+      "codon": "TTA",
+      "nonsense_risk": 2,
+      "is_min_risk_for_aa": false,
+      "synonymous_count": 2,
+      "missense_count": 5
+    },
+    {
+      "amino_acid": "L",
+      "codon": "TTG",
+      "nonsense_risk": 1,
+      "is_min_risk_for_aa": false,
+      "synonymous_count": 2,
+      "missense_count": 6
+    },
+    {
+      "amino_acid": "M",
+      "codon": "ATG",
+      "nonsense_risk": 0,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 0,
+      "missense_count": 9
+    },
+    {
+      "amino_acid": "N",
+      "codon": "AAC",
+      "nonsense_risk": 0,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 1,
+      "missense_count": 8
+    },
+    {
+      "amino_acid": "N",
+      "codon": "AAT",
+      "nonsense_risk": 0,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 1,
+      "missense_count": 8
+    },
+    {
+      "amino_acid": "P",
+      "codon": "CCA",
+      "nonsense_risk": 0,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 3,
+      "missense_count": 6
+    },
+    {
+      "amino_acid": "P",
+      "codon": "CCC",
+      "nonsense_risk": 0,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 3,
+      "missense_count": 6
+    },
+    {
+      "amino_acid": "P",
+      "codon": "CCG",
+      "nonsense_risk": 0,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 3,
+      "missense_count": 6
+    },
+    {
+      "amino_acid": "P",
+      "codon": "CCT",
+      "nonsense_risk": 0,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 3,
+      "missense_count": 6
+    },
+    {
+      "amino_acid": "Q",
+      "codon": "CAA",
+      "nonsense_risk": 1,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 1,
+      "missense_count": 7
+    },
+    {
+      "amino_acid": "Q",
+      "codon": "CAG",
+      "nonsense_risk": 1,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 1,
+      "missense_count": 7
+    },
+    {
+      "amino_acid": "R",
+      "codon": "AGA",
+      "nonsense_risk": 1,
+      "is_min_risk_for_aa": false,
+      "synonymous_count": 2,
+      "missense_count": 6
+    },
+    {
+      "amino_acid": "R",
+      "codon": "AGG",
+      "nonsense_risk": 0,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 2,
+      "missense_count": 7
+    },
+    {
+      "amino_acid": "R",
+      "codon": "CGA",
+      "nonsense_risk": 1,
+      "is_min_risk_for_aa": false,
+      "synonymous_count": 4,
+      "missense_count": 4
+    },
+    {
+      "amino_acid": "R",
+      "codon": "CGC",
+      "nonsense_risk": 0,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 3,
+      "missense_count": 6
+    },
+    {
+      "amino_acid": "R",
+      "codon": "CGG",
+      "nonsense_risk": 0,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 4,
+      "missense_count": 5
+    },
+    {
+      "amino_acid": "R",
+      "codon": "CGT",
+      "nonsense_risk": 0,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 3,
+      "missense_count": 6
+    },
+    {
+      "amino_acid": "S",
+      "codon": "AGC",
+      "nonsense_risk": 0,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 1,
+      "missense_count": 8
+    },
+    {
+      "amino_acid": "S",
+      "codon": "AGT",
+      "nonsense_risk": 0,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 1,
+      "missense_count": 8
+    },
+    {
+      "amino_acid": "S",
+      "codon": "TCA",
+      "nonsense_risk": 2,
+      "is_min_risk_for_aa": false,
+      "synonymous_count": 3,
+      "missense_count": 4
+    },
+    {
+      "amino_acid": "S",
+      "codon": "TCC",
+      "nonsense_risk": 0,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 3,
+      "missense_count": 6
+    },
+    {
+      "amino_acid": "S",
+      "codon": "TCG",
+      "nonsense_risk": 1,
+      "is_min_risk_for_aa": false,
+      "synonymous_count": 3,
+      "missense_count": 5
+    },
+    {
+      "amino_acid": "S",
+      "codon": "TCT",
+      "nonsense_risk": 0,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 3,
+      "missense_count": 6
+    },
+    {
+      "amino_acid": "T",
+      "codon": "ACA",
+      "nonsense_risk": 0,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 3,
+      "missense_count": 6
+    },
+    {
+      "amino_acid": "T",
+      "codon": "ACC",
+      "nonsense_risk": 0,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 3,
+      "missense_count": 6
+    },
+    {
+      "amino_acid": "T",
+      "codon": "ACG",
+      "nonsense_risk": 0,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 3,
+      "missense_count": 6
+    },
+    {
+      "amino_acid": "T",
+      "codon": "ACT",
+      "nonsense_risk": 0,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 3,
+      "missense_count": 6
+    },
+    {
+      "amino_acid": "V",
+      "codon": "GTA",
+      "nonsense_risk": 0,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 3,
+      "missense_count": 6
+    },
+    {
+      "amino_acid": "V",
+      "codon": "GTC",
+      "nonsense_risk": 0,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 3,
+      "missense_count": 6
+    },
+    {
+      "amino_acid": "V",
+      "codon": "GTG",
+      "nonsense_risk": 0,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 3,
+      "missense_count": 6
+    },
+    {
+      "amino_acid": "V",
+      "codon": "GTT",
+      "nonsense_risk": 0,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 3,
+      "missense_count": 6
+    },
+    {
+      "amino_acid": "W",
+      "codon": "TGG",
+      "nonsense_risk": 2,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 0,
+      "missense_count": 7
+    },
+    {
+      "amino_acid": "Y",
+      "codon": "TAC",
+      "nonsense_risk": 2,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 1,
+      "missense_count": 6
+    },
+    {
+      "amino_acid": "Y",
+      "codon": "TAT",
+      "nonsense_risk": 2,
+      "is_min_risk_for_aa": true,
+      "synonymous_count": 1,
+      "missense_count": 6
+    }
+  ],
+  "variants": [
+    {
+      "summary": {
+        "gene": "CFTR",
+        "hgvs_c": "c.1624G>T",
+        "protein_change": "p.Gly542Ter",
+        "original_codon": "GGA",
+        "condition": "Cystic fibrosis",
+        "source": "ClinVar NM_000492.4",
+        "amino_acid": "G",
+        "original_codon_risk": 1,
+        "min_risk_among_synonymous": 0,
+        "safer_codon_examples": "GGC; GGG; GGT",
+        "avoidable_by_codon_choice": "yes"
+      },
+      "risk_rows": [
+        {
+          "amino_acid": "G",
+          "codon": "GGA",
+          "nonsense_risk": 1,
+          "is_min_risk_for_aa": false
+        },
+        {
+          "amino_acid": "G",
+          "codon": "GGC",
+          "nonsense_risk": 0,
+          "is_min_risk_for_aa": true
+        },
+        {
+          "amino_acid": "G",
+          "codon": "GGG",
+          "nonsense_risk": 0,
+          "is_min_risk_for_aa": true
+        },
+        {
+          "amino_acid": "G",
+          "codon": "GGT",
+          "nonsense_risk": 0,
+          "is_min_risk_for_aa": true
+        }
+      ],
+      "position": 1,
+      "old_base": "G",
+      "new_base": "T",
+      "new_codon": "TGA",
+      "no_stop_after": [
+        "GGC",
+        "GGG",
+        "GGT"
+      ],
+      "event_not_applicable": []
+    },
+    {
+      "summary": {
+        "gene": "CFTR",
+        "hgvs_c": "c.1657C>T",
+        "protein_change": "p.Arg553Ter",
+        "original_codon": "CGA",
+        "condition": "Cystic fibrosis",
+        "source": "ClinVar NM_000492.4",
+        "amino_acid": "R",
+        "original_codon_risk": 1,
+        "min_risk_among_synonymous": 0,
+        "safer_codon_examples": "AGG; CGC; CGG; CGT",
+        "avoidable_by_codon_choice": "yes"
+      },
+      "risk_rows": [
+        {
+          "amino_acid": "R",
+          "codon": "AGA",
+          "nonsense_risk": 1,
+          "is_min_risk_for_aa": false
+        },
+        {
+          "amino_acid": "R",
+          "codon": "AGG",
+          "nonsense_risk": 0,
+          "is_min_risk_for_aa": true
+        },
+        {
+          "amino_acid": "R",
+          "codon": "CGA",
+          "nonsense_risk": 1,
+          "is_min_risk_for_aa": false
+        },
+        {
+          "amino_acid": "R",
+          "codon": "CGC",
+          "nonsense_risk": 0,
+          "is_min_risk_for_aa": true
+        },
+        {
+          "amino_acid": "R",
+          "codon": "CGG",
+          "nonsense_risk": 0,
+          "is_min_risk_for_aa": true
+        },
+        {
+          "amino_acid": "R",
+          "codon": "CGT",
+          "nonsense_risk": 0,
+          "is_min_risk_for_aa": true
+        }
+      ],
+      "position": 1,
+      "old_base": "C",
+      "new_base": "T",
+      "new_codon": "TGA",
+      "no_stop_after": [
+        "CGC",
+        "CGG",
+        "CGT"
+      ],
+      "event_not_applicable": [
+        "AGA",
+        "AGG"
+      ]
+    },
+    {
+      "summary": {
+        "gene": "CFTR",
+        "hgvs_c": "c.3484C>T",
+        "protein_change": "p.Arg1162Ter",
+        "original_codon": "CGA",
+        "condition": "Cystic fibrosis",
+        "source": "ClinVar NM_000492.4",
+        "amino_acid": "R",
+        "original_codon_risk": 1,
+        "min_risk_among_synonymous": 0,
+        "safer_codon_examples": "AGG; CGC; CGG; CGT",
+        "avoidable_by_codon_choice": "yes"
+      },
+      "risk_rows": [
+        {
+          "amino_acid": "R",
+          "codon": "AGA",
+          "nonsense_risk": 1,
+          "is_min_risk_for_aa": false
+        },
+        {
+          "amino_acid": "R",
+          "codon": "AGG",
+          "nonsense_risk": 0,
+          "is_min_risk_for_aa": true
+        },
+        {
+          "amino_acid": "R",
+          "codon": "CGA",
+          "nonsense_risk": 1,
+          "is_min_risk_for_aa": false
+        },
+        {
+          "amino_acid": "R",
+          "codon": "CGC",
+          "nonsense_risk": 0,
+          "is_min_risk_for_aa": true
+        },
+        {
+          "amino_acid": "R",
+          "codon": "CGG",
+          "nonsense_risk": 0,
+          "is_min_risk_for_aa": true
+        },
+        {
+          "amino_acid": "R",
+          "codon": "CGT",
+          "nonsense_risk": 0,
+          "is_min_risk_for_aa": true
+        }
+      ],
+      "position": 1,
+      "old_base": "C",
+      "new_base": "T",
+      "new_codon": "TGA",
+      "no_stop_after": [
+        "CGC",
+        "CGG",
+        "CGT"
+      ],
+      "event_not_applicable": [
+        "AGA",
+        "AGG"
+      ]
+    },
+    {
+      "summary": {
+        "gene": "CFTR",
+        "hgvs_c": "c.1397C>G",
+        "protein_change": "p.Ser466Ter",
+        "original_codon": "TCA",
+        "condition": "Cystic fibrosis",
+        "source": "ClinVar NM_000492.4",
+        "amino_acid": "S",
+        "original_codon_risk": 2,
+        "min_risk_among_synonymous": 0,
+        "safer_codon_examples": "AGC; AGT; TCC; TCG; TCT",
+        "avoidable_by_codon_choice": "yes"
+      },
+      "risk_rows": [
+        {
+          "amino_acid": "S",
+          "codon": "AGC",
+          "nonsense_risk": 0,
+          "is_min_risk_for_aa": true
+        },
+        {
+          "amino_acid": "S",
+          "codon": "AGT",
+          "nonsense_risk": 0,
+          "is_min_risk_for_aa": true
+        },
+        {
+          "amino_acid": "S",
+          "codon": "TCA",
+          "nonsense_risk": 2,
+          "is_min_risk_for_aa": false
+        },
+        {
+          "amino_acid": "S",
+          "codon": "TCC",
+          "nonsense_risk": 0,
+          "is_min_risk_for_aa": true
+        },
+        {
+          "amino_acid": "S",
+          "codon": "TCG",
+          "nonsense_risk": 1,
+          "is_min_risk_for_aa": false
+        },
+        {
+          "amino_acid": "S",
+          "codon": "TCT",
+          "nonsense_risk": 0,
+          "is_min_risk_for_aa": true
+        }
+      ],
+      "position": 2,
+      "old_base": "C",
+      "new_base": "G",
+      "new_codon": "TGA",
+      "no_stop_after": [
+        "TCC",
+        "TCG",
+        "TCT"
+      ],
+      "event_not_applicable": [
+        "AGC",
+        "AGT"
+      ]
+    },
+    {
+      "summary": {
+        "gene": "CFTR",
+        "hgvs_c": "c.3846G>A",
+        "protein_change": "p.Trp1282Ter",
+        "original_codon": "TGG",
+        "condition": "Cystic fibrosis",
+        "source": "ClinVar NM_000492.4",
+        "amino_acid": "W",
+        "original_codon_risk": 2,
+        "min_risk_among_synonymous": 2,
+        "safer_codon_examples": "",
+        "avoidable_by_codon_choice": "no"
+      },
+      "risk_rows": [
+        {
+          "amino_acid": "W",
+          "codon": "TGG",
+          "nonsense_risk": 2,
+          "is_min_risk_for_aa": true
+        }
+      ],
+      "position": 3,
+      "old_base": "G",
+      "new_base": "A",
+      "new_codon": "TGA",
+      "no_stop_after": [],
+      "event_not_applicable": []
+    },
+    {
+      "summary": {
+        "gene": "CFTR",
+        "hgvs_c": "c.647G>A",
+        "protein_change": "p.Trp216Ter",
+        "original_codon": "TGG",
+        "condition": "Cystic fibrosis",
+        "source": "ClinVar NM_000492.4",
+        "amino_acid": "W",
+        "original_codon_risk": 2,
+        "min_risk_among_synonymous": 2,
+        "safer_codon_examples": "",
+        "avoidable_by_codon_choice": "no"
+      },
+      "risk_rows": [
+        {
+          "amino_acid": "W",
+          "codon": "TGG",
+          "nonsense_risk": 2,
+          "is_min_risk_for_aa": true
+        }
+      ],
+      "position": 2,
+      "old_base": "G",
+      "new_base": "A",
+      "new_codon": "TAG",
+      "no_stop_after": [],
+      "event_not_applicable": []
+    },
+    {
+      "summary": {
+        "gene": "HBB",
+        "hgvs_c": "c.118C>T",
+        "protein_change": "p.Gln40Ter",
+        "original_codon": "CAG",
+        "condition": "Beta-zero thalassemia",
+        "source": "ClinVar NM_000518.5",
+        "amino_acid": "Q",
+        "original_codon_risk": 1,
+        "min_risk_among_synonymous": 1,
+        "safer_codon_examples": "",
+        "avoidable_by_codon_choice": "no"
+      },
+      "risk_rows": [
+        {
+          "amino_acid": "Q",
+          "codon": "CAA",
+          "nonsense_risk": 1,
+          "is_min_risk_for_aa": true
+        },
+        {
+          "amino_acid": "Q",
+          "codon": "CAG",
+          "nonsense_risk": 1,
+          "is_min_risk_for_aa": true
+        }
+      ],
+      "position": 1,
+      "old_base": "C",
+      "new_base": "T",
+      "new_codon": "TAG",
+      "no_stop_after": [],
+      "event_not_applicable": []
+    },
+    {
+      "summary": {
+        "gene": "HBB",
+        "hgvs_c": "c.394C>T",
+        "protein_change": "p.Gln132Ter",
+        "original_codon": "CAG",
+        "condition": "Beta thalassemia",
+        "source": "ClinVar NM_000518.5",
+        "amino_acid": "Q",
+        "original_codon_risk": 1,
+        "min_risk_among_synonymous": 1,
+        "safer_codon_examples": "",
+        "avoidable_by_codon_choice": "no"
+      },
+      "risk_rows": [
+        {
+          "amino_acid": "Q",
+          "codon": "CAA",
+          "nonsense_risk": 1,
+          "is_min_risk_for_aa": true
+        },
+        {
+          "amino_acid": "Q",
+          "codon": "CAG",
+          "nonsense_risk": 1,
+          "is_min_risk_for_aa": true
+        }
+      ],
+      "position": 1,
+      "old_base": "C",
+      "new_base": "T",
+      "new_codon": "TAG",
+      "no_stop_after": [],
+      "event_not_applicable": []
+    }
+  ]
+}

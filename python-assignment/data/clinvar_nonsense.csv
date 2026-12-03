@@ -1,0 +1,9 @@
+gene,hgvs_c,protein_change,original_codon,new_codon,amino_acid,condition,source
+CFTR,c.1624G>T,p.Gly542Ter,GGA,TGA,G,Cystic fibrosis,ClinVar NM_000492.4
+CFTR,c.1657C>T,p.Arg553Ter,CGA,TGA,R,Cystic fibrosis,ClinVar NM_000492.4
+CFTR,c.3484C>T,p.Arg1162Ter,CGA,TGA,R,Cystic fibrosis,ClinVar NM_000492.4
+CFTR,c.1397C>G,p.Ser466Ter,TCA,TGA,S,Cystic fibrosis,ClinVar NM_000492.4
+CFTR,c.3846G>A,p.Trp1282Ter,TGG,TGA,W,Cystic fibrosis,ClinVar NM_000492.4
+CFTR,c.647G>A,p.Trp216Ter,TGG,TAG,W,Cystic fibrosis,ClinVar NM_000492.4
+HBB,c.118C>T,p.Gln40Ter,CAG,TAG,Q,Beta-zero thalassemia,ClinVar NM_000518.5
+HBB,c.394C>T,p.Gln132Ter,CAG,TAG,Q,Beta thalassemia,ClinVar NM_000518.5
