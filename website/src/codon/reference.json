@@ -5,7 +5,11 @@
       "amino_acid": "A",
       "codon": "GCA",
       "nonsense_risk": 0,
+      "weighted_nonsense_risk": 0,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "",
+      "relative_frequency": 0.23,
       "synonymous_count": 3,
       "missense_count": 6
     },
@@ -13,7 +17,11 @@
       "amino_acid": "A",
       "codon": "GCC",
       "nonsense_risk": 0,
+      "weighted_nonsense_risk": 0,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "",
+      "relative_frequency": 0.4,
       "synonymous_count": 3,
       "missense_count": 6
     },
@@ -21,7 +29,11 @@
       "amino_acid": "A",
       "codon": "GCG",
       "nonsense_risk": 0,
+      "weighted_nonsense_risk": 0,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "",
+      "relative_frequency": 0.11,
       "synonymous_count": 3,
       "missense_count": 6
     },
@@ -29,7 +41,11 @@
       "amino_acid": "A",
       "codon": "GCT",
       "nonsense_risk": 0,
+      "weighted_nonsense_risk": 0,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "",
+      "relative_frequency": 0.27,
       "synonymous_count": 3,
       "missense_count": 6
     },
@@ -37,7 +53,11 @@
       "amino_acid": "C",
       "codon": "TGC",
       "nonsense_risk": 1,
+      "weighted_nonsense_risk": 1,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "3번째 C>A → TGA (transversion, 가중치 1)",
+      "relative_frequency": 0.54,
       "synonymous_count": 1,
       "missense_count": 7
     },
@@ -45,7 +65,11 @@
       "amino_acid": "C",
       "codon": "TGT",
       "nonsense_risk": 1,
+      "weighted_nonsense_risk": 1,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "3번째 T>A → TGA (transversion, 가중치 1)",
+      "relative_frequency": 0.46,
       "synonymous_count": 1,
       "missense_count": 7
     },
@@ -53,7 +77,11 @@
       "amino_acid": "D",
       "codon": "GAC",
       "nonsense_risk": 0,
+      "weighted_nonsense_risk": 0,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "",
+      "relative_frequency": 0.54,
       "synonymous_count": 1,
       "missense_count": 8
     },
@@ -61,7 +89,11 @@
       "amino_acid": "D",
       "codon": "GAT",
       "nonsense_risk": 0,
+      "weighted_nonsense_risk": 0,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "",
+      "relative_frequency": 0.46,
       "synonymous_count": 1,
       "missense_count": 8
     },
@@ -69,7 +101,11 @@
       "amino_acid": "E",
       "codon": "GAA",
       "nonsense_risk": 1,
+      "weighted_nonsense_risk": 1,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "1번째 G>T → TAA (transversion, 가중치 1)",
+      "relative_frequency": 0.42,
       "synonymous_count": 1,
       "missense_count": 7
     },
@@ -77,7 +113,11 @@
       "amino_acid": "E",
       "codon": "GAG",
       "nonsense_risk": 1,
+      "weighted_nonsense_risk": 1,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "1번째 G>T → TAG (transversion, 가중치 1)",
+      "relative_frequency": 0.58,
       "synonymous_count": 1,
       "missense_count": 7
     },
@@ -85,7 +125,11 @@
       "amino_acid": "F",
       "codon": "TTC",
       "nonsense_risk": 0,
+      "weighted_nonsense_risk": 0,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "",
+      "relative_frequency": 0.54,
       "synonymous_count": 1,
       "missense_count": 8
     },
@@ -93,7 +137,11 @@
       "amino_acid": "F",
       "codon": "TTT",
       "nonsense_risk": 0,
+      "weighted_nonsense_risk": 0,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "",
+      "relative_frequency": 0.46,
       "synonymous_count": 1,
       "missense_count": 8
     },
@@ -101,7 +149,11 @@
       "amino_acid": "G",
       "codon": "GGA",
       "nonsense_risk": 1,
+      "weighted_nonsense_risk": 1,
       "is_min_risk_for_aa": false,
+      "is_min_weighted_for_aa": false,
+      "nonsense_events": "1번째 G>T → TGA (transversion, 가중치 1)",
+      "relative_frequency": 0.25,
       "synonymous_count": 3,
       "missense_count": 5
     },
@@ -109,7 +161,11 @@
       "amino_acid": "G",
       "codon": "GGC",
       "nonsense_risk": 0,
+      "weighted_nonsense_risk": 0,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "",
+      "relative_frequency": 0.34,
       "synonymous_count": 3,
       "missense_count": 6
     },
@@ -117,7 +173,11 @@
       "amino_acid": "G",
       "codon": "GGG",
       "nonsense_risk": 0,
+      "weighted_nonsense_risk": 0,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "",
+      "relative_frequency": 0.25,
       "synonymous_count": 3,
       "missense_count": 6
     },
@@ -125,7 +185,11 @@
       "amino_acid": "G",
       "codon": "GGT",
       "nonsense_risk": 0,
+      "weighted_nonsense_risk": 0,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "",
+      "relative_frequency": 0.16,
       "synonymous_count": 3,
       "missense_count": 6
     },
@@ -133,7 +197,11 @@
       "amino_acid": "H",
       "codon": "CAC",
       "nonsense_risk": 0,
+      "weighted_nonsense_risk": 0,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "",
+      "relative_frequency": 0.58,
       "synonymous_count": 1,
       "missense_count": 8
     },
@@ -141,7 +209,11 @@
       "amino_acid": "H",
       "codon": "CAT",
       "nonsense_risk": 0,
+      "weighted_nonsense_risk": 0,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "",
+      "relative_frequency": 0.42,
       "synonymous_count": 1,
       "missense_count": 8
     },
@@ -149,7 +221,11 @@
       "amino_acid": "I",
       "codon": "ATA",
       "nonsense_risk": 0,
+      "weighted_nonsense_risk": 0,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "",
+      "relative_frequency": 0.17,
       "synonymous_count": 2,
       "missense_count": 7
     },
@@ -157,7 +233,11 @@
       "amino_acid": "I",
       "codon": "ATC",
       "nonsense_risk": 0,
+      "weighted_nonsense_risk": 0,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "",
+      "relative_frequency": 0.47,
       "synonymous_count": 2,
       "missense_count": 7
     },
@@ -165,7 +245,11 @@
       "amino_acid": "I",
       "codon": "ATT",
       "nonsense_risk": 0,
+      "weighted_nonsense_risk": 0,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "",
+      "relative_frequency": 0.36,
       "synonymous_count": 2,
       "missense_count": 7
     },
@@ -173,7 +257,11 @@
       "amino_acid": "K",
       "codon": "AAA",
       "nonsense_risk": 1,
+      "weighted_nonsense_risk": 1,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "1번째 A>T → TAA (transversion, 가중치 1)",
+      "relative_frequency": 0.43,
       "synonymous_count": 1,
       "missense_count": 7
     },
@@ -181,7 +269,11 @@
       "amino_acid": "K",
       "codon": "AAG",
       "nonsense_risk": 1,
+      "weighted_nonsense_risk": 1,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "1번째 A>T → TAG (transversion, 가중치 1)",
+      "relative_frequency": 0.57,
       "synonymous_count": 1,
       "missense_count": 7
     },
@@ -189,7 +281,11 @@
       "amino_acid": "L",
       "codon": "CTA",
       "nonsense_risk": 0,
+      "weighted_nonsense_risk": 0,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "",
+      "relative_frequency": 0.07,
       "synonymous_count": 4,
       "missense_count": 5
     },
@@ -197,7 +293,11 @@
       "amino_acid": "L",
       "codon": "CTC",
       "nonsense_risk": 0,
+      "weighted_nonsense_risk": 0,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "",
+      "relative_frequency": 0.2,
       "synonymous_count": 3,
       "missense_count": 6
     },
@@ -205,7 +305,11 @@
       "amino_acid": "L",
       "codon": "CTG",
       "nonsense_risk": 0,
+      "weighted_nonsense_risk": 0,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "",
+      "relative_frequency": 0.4,
       "synonymous_count": 4,
       "missense_count": 5
     },
@@ -213,7 +317,11 @@
       "amino_acid": "L",
       "codon": "CTT",
       "nonsense_risk": 0,
+      "weighted_nonsense_risk": 0,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "",
+      "relative_frequency": 0.13,
       "synonymous_count": 3,
       "missense_count": 6
     },
@@ -221,7 +329,11 @@
       "amino_acid": "L",
       "codon": "TTA",
       "nonsense_risk": 2,
+      "weighted_nonsense_risk": 2,
       "is_min_risk_for_aa": false,
+      "is_min_weighted_for_aa": false,
+      "nonsense_events": "2번째 T>A → TAA (transversion, 가중치 1) | 2번째 T>G → TGA (transversion, 가중치 1)",
+      "relative_frequency": 0.08,
       "synonymous_count": 2,
       "missense_count": 5
     },
@@ -229,7 +341,11 @@
       "amino_acid": "L",
       "codon": "TTG",
       "nonsense_risk": 1,
+      "weighted_nonsense_risk": 1,
       "is_min_risk_for_aa": false,
+      "is_min_weighted_for_aa": false,
+      "nonsense_events": "2번째 T>A → TAG (transversion, 가중치 1)",
+      "relative_frequency": 0.13,
       "synonymous_count": 2,
       "missense_count": 6
     },
@@ -237,7 +353,11 @@
       "amino_acid": "M",
       "codon": "ATG",
       "nonsense_risk": 0,
+      "weighted_nonsense_risk": 0,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "",
+      "relative_frequency": 1.0,
       "synonymous_count": 0,
       "missense_count": 9
     },
@@ -245,7 +365,11 @@
       "amino_acid": "N",
       "codon": "AAC",
       "nonsense_risk": 0,
+      "weighted_nonsense_risk": 0,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "",
+      "relative_frequency": 0.53,
       "synonymous_count": 1,
       "missense_count": 8
     },
@@ -253,7 +377,11 @@
       "amino_acid": "N",
       "codon": "AAT",
       "nonsense_risk": 0,
+      "weighted_nonsense_risk": 0,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "",
+      "relative_frequency": 0.47,
       "synonymous_count": 1,
       "missense_count": 8
     },
@@ -261,7 +389,11 @@
       "amino_acid": "P",
       "codon": "CCA",
       "nonsense_risk": 0,
+      "weighted_nonsense_risk": 0,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "",
+      "relative_frequency": 0.28,
       "synonymous_count": 3,
       "missense_count": 6
     },
@@ -269,7 +401,11 @@
       "amino_acid": "P",
       "codon": "CCC",
       "nonsense_risk": 0,
+      "weighted_nonsense_risk": 0,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "",
+      "relative_frequency": 0.32,
       "synonymous_count": 3,
       "missense_count": 6
     },
@@ -277,7 +413,11 @@
       "amino_acid": "P",
       "codon": "CCG",
       "nonsense_risk": 0,
+      "weighted_nonsense_risk": 0,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "",
+      "relative_frequency": 0.11,
       "synonymous_count": 3,
       "missense_count": 6
     },
@@ -285,7 +425,11 @@
       "amino_acid": "P",
       "codon": "CCT",
       "nonsense_risk": 0,
+      "weighted_nonsense_risk": 0,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "",
+      "relative_frequency": 0.29,
       "synonymous_count": 3,
       "missense_count": 6
     },
@@ -293,7 +437,11 @@
       "amino_acid": "Q",
       "codon": "CAA",
       "nonsense_risk": 1,
+      "weighted_nonsense_risk": 2,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "1번째 C>T → TAA (transition, 가중치 2)",
+      "relative_frequency": 0.27,
       "synonymous_count": 1,
       "missense_count": 7
     },
@@ -301,7 +449,11 @@
       "amino_acid": "Q",
       "codon": "CAG",
       "nonsense_risk": 1,
+      "weighted_nonsense_risk": 2,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "1번째 C>T → TAG (transition, 가중치 2)",
+      "relative_frequency": 0.73,
       "synonymous_count": 1,
       "missense_count": 7
     },
@@ -309,7 +461,11 @@
       "amino_acid": "R",
       "codon": "AGA",
       "nonsense_risk": 1,
+      "weighted_nonsense_risk": 1,
       "is_min_risk_for_aa": false,
+      "is_min_weighted_for_aa": false,
+      "nonsense_events": "1번째 A>T → TGA (transversion, 가중치 1)",
+      "relative_frequency": 0.21,
       "synonymous_count": 2,
       "missense_count": 6
     },
@@ -317,7 +473,11 @@
       "amino_acid": "R",
       "codon": "AGG",
       "nonsense_risk": 0,
+      "weighted_nonsense_risk": 0,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "",
+      "relative_frequency": 0.21,
       "synonymous_count": 2,
       "missense_count": 7
     },
@@ -325,7 +485,11 @@
       "amino_acid": "R",
       "codon": "CGA",
       "nonsense_risk": 1,
+      "weighted_nonsense_risk": 10,
       "is_min_risk_for_aa": false,
+      "is_min_weighted_for_aa": false,
+      "nonsense_events": "1번째 C>T → TGA (cpg_transition, 가중치 10)",
+      "relative_frequency": 0.11,
       "synonymous_count": 4,
       "missense_count": 4
     },
@@ -333,7 +497,11 @@
       "amino_acid": "R",
       "codon": "CGC",
       "nonsense_risk": 0,
+      "weighted_nonsense_risk": 0,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "",
+      "relative_frequency": 0.18,
       "synonymous_count": 3,
       "missense_count": 6
     },
@@ -341,7 +509,11 @@
       "amino_acid": "R",
       "codon": "CGG",
       "nonsense_risk": 0,
+      "weighted_nonsense_risk": 0,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "",
+      "relative_frequency": 0.2,
       "synonymous_count": 4,
       "missense_count": 5
     },
@@ -349,7 +521,11 @@
       "amino_acid": "R",
       "codon": "CGT",
       "nonsense_risk": 0,
+      "weighted_nonsense_risk": 0,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "",
+      "relative_frequency": 0.08,
       "synonymous_count": 3,
       "missense_count": 6
     },
@@ -357,7 +533,11 @@
       "amino_acid": "S",
       "codon": "AGC",
       "nonsense_risk": 0,
+      "weighted_nonsense_risk": 0,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "",
+      "relative_frequency": 0.24,
       "synonymous_count": 1,
       "missense_count": 8
     },
@@ -365,7 +545,11 @@
       "amino_acid": "S",
       "codon": "AGT",
       "nonsense_risk": 0,
+      "weighted_nonsense_risk": 0,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "",
+      "relative_frequency": 0.15,
       "synonymous_count": 1,
       "missense_count": 8
     },
@@ -373,7 +557,11 @@
       "amino_acid": "S",
       "codon": "TCA",
       "nonsense_risk": 2,
+      "weighted_nonsense_risk": 2,
       "is_min_risk_for_aa": false,
+      "is_min_weighted_for_aa": false,
+      "nonsense_events": "2번째 C>A → TAA (transversion, 가중치 1) | 2번째 C>G → TGA (transversion, 가중치 1)",
+      "relative_frequency": 0.15,
       "synonymous_count": 3,
       "missense_count": 4
     },
@@ -381,7 +569,11 @@
       "amino_acid": "S",
       "codon": "TCC",
       "nonsense_risk": 0,
+      "weighted_nonsense_risk": 0,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "",
+      "relative_frequency": 0.22,
       "synonymous_count": 3,
       "missense_count": 6
     },
@@ -389,7 +581,11 @@
       "amino_acid": "S",
       "codon": "TCG",
       "nonsense_risk": 1,
+      "weighted_nonsense_risk": 1,
       "is_min_risk_for_aa": false,
+      "is_min_weighted_for_aa": false,
+      "nonsense_events": "2번째 C>A → TAG (transversion, 가중치 1)",
+      "relative_frequency": 0.05,
       "synonymous_count": 3,
       "missense_count": 5
     },
@@ -397,7 +593,11 @@
       "amino_acid": "S",
       "codon": "TCT",
       "nonsense_risk": 0,
+      "weighted_nonsense_risk": 0,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "",
+      "relative_frequency": 0.19,
       "synonymous_count": 3,
       "missense_count": 6
     },
@@ -405,7 +605,11 @@
       "amino_acid": "T",
       "codon": "ACA",
       "nonsense_risk": 0,
+      "weighted_nonsense_risk": 0,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "",
+      "relative_frequency": 0.28,
       "synonymous_count": 3,
       "missense_count": 6
     },
@@ -413,7 +617,11 @@
       "amino_acid": "T",
       "codon": "ACC",
       "nonsense_risk": 0,
+      "weighted_nonsense_risk": 0,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "",
+      "relative_frequency": 0.36,
       "synonymous_count": 3,
       "missense_count": 6
     },
@@ -421,7 +629,11 @@
       "amino_acid": "T",
       "codon": "ACG",
       "nonsense_risk": 0,
+      "weighted_nonsense_risk": 0,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "",
+      "relative_frequency": 0.11,
       "synonymous_count": 3,
       "missense_count": 6
     },
@@ -429,7 +641,11 @@
       "amino_acid": "T",
       "codon": "ACT",
       "nonsense_risk": 0,
+      "weighted_nonsense_risk": 0,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "",
+      "relative_frequency": 0.25,
       "synonymous_count": 3,
       "missense_count": 6
     },
@@ -437,7 +653,11 @@
       "amino_acid": "V",
       "codon": "GTA",
       "nonsense_risk": 0,
+      "weighted_nonsense_risk": 0,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "",
+      "relative_frequency": 0.12,
       "synonymous_count": 3,
       "missense_count": 6
     },
@@ -445,7 +665,11 @@
       "amino_acid": "V",
       "codon": "GTC",
       "nonsense_risk": 0,
+      "weighted_nonsense_risk": 0,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "",
+      "relative_frequency": 0.24,
       "synonymous_count": 3,
       "missense_count": 6
     },
@@ -453,7 +677,11 @@
       "amino_acid": "V",
       "codon": "GTG",
       "nonsense_risk": 0,
+      "weighted_nonsense_risk": 0,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "",
+      "relative_frequency": 0.46,
       "synonymous_count": 3,
       "missense_count": 6
     },
@@ -461,7 +689,11 @@
       "amino_acid": "V",
       "codon": "GTT",
       "nonsense_risk": 0,
+      "weighted_nonsense_risk": 0,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "",
+      "relative_frequency": 0.18,
       "synonymous_count": 3,
       "missense_count": 6
     },
@@ -469,7 +701,11 @@
       "amino_acid": "W",
       "codon": "TGG",
       "nonsense_risk": 2,
+      "weighted_nonsense_risk": 4,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "2번째 G>A → TAG (transition, 가중치 2) | 3번째 G>A → TGA (transition, 가중치 2)",
+      "relative_frequency": 1.0,
       "synonymous_count": 0,
       "missense_count": 7
     },
@@ -477,7 +713,11 @@
       "amino_acid": "Y",
       "codon": "TAC",
       "nonsense_risk": 2,
+      "weighted_nonsense_risk": 2,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "3번째 C>A → TAA (transversion, 가중치 1) | 3번째 C>G → TAG (transversion, 가중치 1)",
+      "relative_frequency": 0.56,
       "synonymous_count": 1,
       "missense_count": 6
     },
@@ -485,7 +725,11 @@
       "amino_acid": "Y",
       "codon": "TAT",
       "nonsense_risk": 2,
+      "weighted_nonsense_risk": 2,
       "is_min_risk_for_aa": true,
+      "is_min_weighted_for_aa": true,
+      "nonsense_events": "3번째 T>A → TAA (transversion, 가중치 1) | 3번째 T>G → TAG (transversion, 가중치 1)",
+      "relative_frequency": 0.44,
       "synonymous_count": 1,
       "missense_count": 6
     }
@@ -497,11 +741,17 @@
         "hgvs_c": "c.1624G>T",
         "protein_change": "p.Gly542Ter",
         "original_codon": "GGA",
+        "new_codon": "TGA",
         "condition": "Cystic fibrosis",
         "source": "ClinVar NM_000492.4",
+        "codon_evidence": "과제 제공 데이터",
         "amino_acid": "G",
+        "substitution_class": "transversion",
+        "substitution_weight": 1,
         "original_codon_risk": 1,
+        "original_weighted_risk": 1,
         "min_risk_among_synonymous": 0,
+        "min_weighted_among_synonymous": 0,
         "safer_codon_examples": "GGC; GGG; GGT",
         "avoidable_by_codon_choice": "yes"
       },
@@ -510,31 +760,58 @@
           "amino_acid": "G",
           "codon": "GGA",
           "nonsense_risk": 1,
-          "is_min_risk_for_aa": false
+          "weighted_nonsense_risk": 1,
+          "is_min_risk_for_aa": false,
+          "is_min_weighted_for_aa": false,
+          "nonsense_events": "1번째 G>T → TGA (transversion, 가중치 1)",
+          "relative_frequency": 0.25
         },
         {
           "amino_acid": "G",
           "codon": "GGC",
           "nonsense_risk": 0,
-          "is_min_risk_for_aa": true
+          "weighted_nonsense_risk": 0,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "",
+          "relative_frequency": 0.34
         },
         {
           "amino_acid": "G",
           "codon": "GGG",
           "nonsense_risk": 0,
-          "is_min_risk_for_aa": true
+          "weighted_nonsense_risk": 0,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "",
+          "relative_frequency": 0.25
         },
         {
           "amino_acid": "G",
           "codon": "GGT",
           "nonsense_risk": 0,
-          "is_min_risk_for_aa": true
+          "weighted_nonsense_risk": 0,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "",
+          "relative_frequency": 0.16
         }
       ],
       "position": 1,
       "old_base": "G",
       "new_base": "T",
       "new_codon": "TGA",
+      "substitution_class": "transversion",
+      "events": [
+        {
+          "position": 1,
+          "old_base": "G",
+          "new_base": "T",
+          "stop_codon": "TGA",
+          "substitution_class": "transversion",
+          "weight": 1
+        }
+      ],
       "no_stop_after": [
         "GGC",
         "GGG",
@@ -548,11 +825,17 @@
         "hgvs_c": "c.1657C>T",
         "protein_change": "p.Arg553Ter",
         "original_codon": "CGA",
+        "new_codon": "TGA",
         "condition": "Cystic fibrosis",
         "source": "ClinVar NM_000492.4",
+        "codon_evidence": "과제 제공 데이터",
         "amino_acid": "R",
+        "substitution_class": "cpg_transition",
+        "substitution_weight": 10,
         "original_codon_risk": 1,
+        "original_weighted_risk": 10,
         "min_risk_among_synonymous": 0,
+        "min_weighted_among_synonymous": 0,
         "safer_codon_examples": "AGG; CGC; CGG; CGT",
         "avoidable_by_codon_choice": "yes"
       },
@@ -561,43 +844,78 @@
           "amino_acid": "R",
           "codon": "AGA",
           "nonsense_risk": 1,
-          "is_min_risk_for_aa": false
+          "weighted_nonsense_risk": 1,
+          "is_min_risk_for_aa": false,
+          "is_min_weighted_for_aa": false,
+          "nonsense_events": "1번째 A>T → TGA (transversion, 가중치 1)",
+          "relative_frequency": 0.21
         },
         {
           "amino_acid": "R",
           "codon": "AGG",
           "nonsense_risk": 0,
-          "is_min_risk_for_aa": true
+          "weighted_nonsense_risk": 0,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "",
+          "relative_frequency": 0.21
         },
         {
           "amino_acid": "R",
           "codon": "CGA",
           "nonsense_risk": 1,
-          "is_min_risk_for_aa": false
+          "weighted_nonsense_risk": 10,
+          "is_min_risk_for_aa": false,
+          "is_min_weighted_for_aa": false,
+          "nonsense_events": "1번째 C>T → TGA (cpg_transition, 가중치 10)",
+          "relative_frequency": 0.11
         },
         {
           "amino_acid": "R",
           "codon": "CGC",
           "nonsense_risk": 0,
-          "is_min_risk_for_aa": true
+          "weighted_nonsense_risk": 0,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "",
+          "relative_frequency": 0.18
         },
         {
           "amino_acid": "R",
           "codon": "CGG",
           "nonsense_risk": 0,
-          "is_min_risk_for_aa": true
+          "weighted_nonsense_risk": 0,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "",
+          "relative_frequency": 0.2
         },
         {
           "amino_acid": "R",
           "codon": "CGT",
           "nonsense_risk": 0,
-          "is_min_risk_for_aa": true
+          "weighted_nonsense_risk": 0,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "",
+          "relative_frequency": 0.08
         }
       ],
       "position": 1,
       "old_base": "C",
       "new_base": "T",
       "new_codon": "TGA",
+      "substitution_class": "cpg_transition",
+      "events": [
+        {
+          "position": 1,
+          "old_base": "C",
+          "new_base": "T",
+          "stop_codon": "TGA",
+          "substitution_class": "cpg_transition",
+          "weight": 10
+        }
+      ],
       "no_stop_after": [
         "CGC",
         "CGG",
@@ -614,11 +932,17 @@
         "hgvs_c": "c.3484C>T",
         "protein_change": "p.Arg1162Ter",
         "original_codon": "CGA",
+        "new_codon": "TGA",
         "condition": "Cystic fibrosis",
         "source": "ClinVar NM_000492.4",
+        "codon_evidence": "과제 제공 데이터",
         "amino_acid": "R",
+        "substitution_class": "cpg_transition",
+        "substitution_weight": 10,
         "original_codon_risk": 1,
+        "original_weighted_risk": 10,
         "min_risk_among_synonymous": 0,
+        "min_weighted_among_synonymous": 0,
         "safer_codon_examples": "AGG; CGC; CGG; CGT",
         "avoidable_by_codon_choice": "yes"
       },
@@ -627,43 +951,78 @@
           "amino_acid": "R",
           "codon": "AGA",
           "nonsense_risk": 1,
-          "is_min_risk_for_aa": false
+          "weighted_nonsense_risk": 1,
+          "is_min_risk_for_aa": false,
+          "is_min_weighted_for_aa": false,
+          "nonsense_events": "1번째 A>T → TGA (transversion, 가중치 1)",
+          "relative_frequency": 0.21
         },
         {
           "amino_acid": "R",
           "codon": "AGG",
           "nonsense_risk": 0,
-          "is_min_risk_for_aa": true
+          "weighted_nonsense_risk": 0,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "",
+          "relative_frequency": 0.21
         },
         {
           "amino_acid": "R",
           "codon": "CGA",
           "nonsense_risk": 1,
-          "is_min_risk_for_aa": false
+          "weighted_nonsense_risk": 10,
+          "is_min_risk_for_aa": false,
+          "is_min_weighted_for_aa": false,
+          "nonsense_events": "1번째 C>T → TGA (cpg_transition, 가중치 10)",
+          "relative_frequency": 0.11
         },
         {
           "amino_acid": "R",
           "codon": "CGC",
           "nonsense_risk": 0,
-          "is_min_risk_for_aa": true
+          "weighted_nonsense_risk": 0,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "",
+          "relative_frequency": 0.18
         },
         {
           "amino_acid": "R",
           "codon": "CGG",
           "nonsense_risk": 0,
-          "is_min_risk_for_aa": true
+          "weighted_nonsense_risk": 0,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "",
+          "relative_frequency": 0.2
         },
         {
           "amino_acid": "R",
           "codon": "CGT",
           "nonsense_risk": 0,
-          "is_min_risk_for_aa": true
+          "weighted_nonsense_risk": 0,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "",
+          "relative_frequency": 0.08
         }
       ],
       "position": 1,
       "old_base": "C",
       "new_base": "T",
       "new_codon": "TGA",
+      "substitution_class": "cpg_transition",
+      "events": [
+        {
+          "position": 1,
+          "old_base": "C",
+          "new_base": "T",
+          "stop_codon": "TGA",
+          "substitution_class": "cpg_transition",
+          "weight": 10
+        }
+      ],
       "no_stop_after": [
         "CGC",
         "CGG",
@@ -680,11 +1039,17 @@
         "hgvs_c": "c.1397C>G",
         "protein_change": "p.Ser466Ter",
         "original_codon": "TCA",
+        "new_codon": "TGA",
         "condition": "Cystic fibrosis",
         "source": "ClinVar NM_000492.4",
+        "codon_evidence": "과제 제공 데이터",
         "amino_acid": "S",
+        "substitution_class": "transversion",
+        "substitution_weight": 1,
         "original_codon_risk": 2,
+        "original_weighted_risk": 2,
         "min_risk_among_synonymous": 0,
+        "min_weighted_among_synonymous": 0,
         "safer_codon_examples": "AGC; AGT; TCC; TCG; TCT",
         "avoidable_by_codon_choice": "yes"
       },
@@ -693,43 +1058,86 @@
           "amino_acid": "S",
           "codon": "AGC",
           "nonsense_risk": 0,
-          "is_min_risk_for_aa": true
+          "weighted_nonsense_risk": 0,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "",
+          "relative_frequency": 0.24
         },
         {
           "amino_acid": "S",
           "codon": "AGT",
           "nonsense_risk": 0,
-          "is_min_risk_for_aa": true
+          "weighted_nonsense_risk": 0,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "",
+          "relative_frequency": 0.15
         },
         {
           "amino_acid": "S",
           "codon": "TCA",
           "nonsense_risk": 2,
-          "is_min_risk_for_aa": false
+          "weighted_nonsense_risk": 2,
+          "is_min_risk_for_aa": false,
+          "is_min_weighted_for_aa": false,
+          "nonsense_events": "2번째 C>A → TAA (transversion, 가중치 1) | 2번째 C>G → TGA (transversion, 가중치 1)",
+          "relative_frequency": 0.15
         },
         {
           "amino_acid": "S",
           "codon": "TCC",
           "nonsense_risk": 0,
-          "is_min_risk_for_aa": true
+          "weighted_nonsense_risk": 0,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "",
+          "relative_frequency": 0.22
         },
         {
           "amino_acid": "S",
           "codon": "TCG",
           "nonsense_risk": 1,
-          "is_min_risk_for_aa": false
+          "weighted_nonsense_risk": 1,
+          "is_min_risk_for_aa": false,
+          "is_min_weighted_for_aa": false,
+          "nonsense_events": "2번째 C>A → TAG (transversion, 가중치 1)",
+          "relative_frequency": 0.05
         },
         {
           "amino_acid": "S",
           "codon": "TCT",
           "nonsense_risk": 0,
-          "is_min_risk_for_aa": true
+          "weighted_nonsense_risk": 0,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "",
+          "relative_frequency": 0.19
         }
       ],
       "position": 2,
       "old_base": "C",
       "new_base": "G",
       "new_codon": "TGA",
+      "substitution_class": "transversion",
+      "events": [
+        {
+          "position": 2,
+          "old_base": "C",
+          "new_base": "A",
+          "stop_codon": "TAA",
+          "substitution_class": "transversion",
+          "weight": 1
+        },
+        {
+          "position": 2,
+          "old_base": "C",
+          "new_base": "G",
+          "stop_codon": "TGA",
+          "substitution_class": "transversion",
+          "weight": 1
+        }
+      ],
       "no_stop_after": [
         "TCC",
         "TCG",
@@ -746,11 +1154,17 @@
         "hgvs_c": "c.3846G>A",
         "protein_change": "p.Trp1282Ter",
         "original_codon": "TGG",
+        "new_codon": "TGA",
         "condition": "Cystic fibrosis",
         "source": "ClinVar NM_000492.4",
+        "codon_evidence": "과제 제공 데이터",
         "amino_acid": "W",
+        "substitution_class": "transition",
+        "substitution_weight": 2,
         "original_codon_risk": 2,
+        "original_weighted_risk": 4,
         "min_risk_among_synonymous": 2,
+        "min_weighted_among_synonymous": 4,
         "safer_codon_examples": "",
         "avoidable_by_codon_choice": "no"
       },
@@ -759,13 +1173,36 @@
           "amino_acid": "W",
           "codon": "TGG",
           "nonsense_risk": 2,
-          "is_min_risk_for_aa": true
+          "weighted_nonsense_risk": 4,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "2번째 G>A → TAG (transition, 가중치 2) | 3번째 G>A → TGA (transition, 가중치 2)",
+          "relative_frequency": 1.0
         }
       ],
       "position": 3,
       "old_base": "G",
       "new_base": "A",
       "new_codon": "TGA",
+      "substitution_class": "transition",
+      "events": [
+        {
+          "position": 2,
+          "old_base": "G",
+          "new_base": "A",
+          "stop_codon": "TAG",
+          "substitution_class": "transition",
+          "weight": 2
+        },
+        {
+          "position": 3,
+          "old_base": "G",
+          "new_base": "A",
+          "stop_codon": "TGA",
+          "substitution_class": "transition",
+          "weight": 2
+        }
+      ],
       "no_stop_after": [],
       "event_not_applicable": []
     },
@@ -775,11 +1212,17 @@
         "hgvs_c": "c.647G>A",
         "protein_change": "p.Trp216Ter",
         "original_codon": "TGG",
+        "new_codon": "TAG",
         "condition": "Cystic fibrosis",
         "source": "ClinVar NM_000492.4",
+        "codon_evidence": "과제 제공 데이터",
         "amino_acid": "W",
+        "substitution_class": "transition",
+        "substitution_weight": 2,
         "original_codon_risk": 2,
+        "original_weighted_risk": 4,
         "min_risk_among_synonymous": 2,
+        "min_weighted_among_synonymous": 4,
         "safer_codon_examples": "",
         "avoidable_by_codon_choice": "no"
       },
@@ -788,13 +1231,36 @@
           "amino_acid": "W",
           "codon": "TGG",
           "nonsense_risk": 2,
-          "is_min_risk_for_aa": true
+          "weighted_nonsense_risk": 4,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "2번째 G>A → TAG (transition, 가중치 2) | 3번째 G>A → TGA (transition, 가중치 2)",
+          "relative_frequency": 1.0
         }
       ],
       "position": 2,
       "old_base": "G",
       "new_base": "A",
       "new_codon": "TAG",
+      "substitution_class": "transition",
+      "events": [
+        {
+          "position": 2,
+          "old_base": "G",
+          "new_base": "A",
+          "stop_codon": "TAG",
+          "substitution_class": "transition",
+          "weight": 2
+        },
+        {
+          "position": 3,
+          "old_base": "G",
+          "new_base": "A",
+          "stop_codon": "TGA",
+          "substitution_class": "transition",
+          "weight": 2
+        }
+      ],
       "no_stop_after": [],
       "event_not_applicable": []
     },
@@ -804,11 +1270,17 @@
         "hgvs_c": "c.118C>T",
         "protein_change": "p.Gln40Ter",
         "original_codon": "CAG",
+        "new_codon": "TAG",
         "condition": "Beta-zero thalassemia",
         "source": "ClinVar NM_000518.5",
+        "codon_evidence": "과제 제공 데이터",
         "amino_acid": "Q",
+        "substitution_class": "transition",
+        "substitution_weight": 2,
         "original_codon_risk": 1,
+        "original_weighted_risk": 2,
         "min_risk_among_synonymous": 1,
+        "min_weighted_among_synonymous": 2,
         "safer_codon_examples": "",
         "avoidable_by_codon_choice": "no"
       },
@@ -817,19 +1289,38 @@
           "amino_acid": "Q",
           "codon": "CAA",
           "nonsense_risk": 1,
-          "is_min_risk_for_aa": true
+          "weighted_nonsense_risk": 2,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "1번째 C>T → TAA (transition, 가중치 2)",
+          "relative_frequency": 0.27
         },
         {
           "amino_acid": "Q",
           "codon": "CAG",
           "nonsense_risk": 1,
-          "is_min_risk_for_aa": true
+          "weighted_nonsense_risk": 2,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "1번째 C>T → TAG (transition, 가중치 2)",
+          "relative_frequency": 0.73
         }
       ],
       "position": 1,
       "old_base": "C",
       "new_base": "T",
       "new_codon": "TAG",
+      "substitution_class": "transition",
+      "events": [
+        {
+          "position": 1,
+          "old_base": "C",
+          "new_base": "T",
+          "stop_codon": "TAG",
+          "substitution_class": "transition",
+          "weight": 2
+        }
+      ],
       "no_stop_after": [],
       "event_not_applicable": []
     },
@@ -839,11 +1330,17 @@
         "hgvs_c": "c.394C>T",
         "protein_change": "p.Gln132Ter",
         "original_codon": "CAG",
+        "new_codon": "TAG",
         "condition": "Beta thalassemia",
         "source": "ClinVar NM_000518.5",
+        "codon_evidence": "과제 제공 데이터",
         "amino_acid": "Q",
+        "substitution_class": "transition",
+        "substitution_weight": 2,
         "original_codon_risk": 1,
+        "original_weighted_risk": 2,
         "min_risk_among_synonymous": 1,
+        "min_weighted_among_synonymous": 2,
         "safer_codon_examples": "",
         "avoidable_by_codon_choice": "no"
       },
@@ -852,21 +1349,1286 @@
           "amino_acid": "Q",
           "codon": "CAA",
           "nonsense_risk": 1,
-          "is_min_risk_for_aa": true
+          "weighted_nonsense_risk": 2,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "1번째 C>T → TAA (transition, 가중치 2)",
+          "relative_frequency": 0.27
         },
         {
           "amino_acid": "Q",
           "codon": "CAG",
           "nonsense_risk": 1,
-          "is_min_risk_for_aa": true
+          "weighted_nonsense_risk": 2,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "1번째 C>T → TAG (transition, 가중치 2)",
+          "relative_frequency": 0.73
         }
       ],
       "position": 1,
       "old_base": "C",
       "new_base": "T",
       "new_codon": "TAG",
+      "substitution_class": "transition",
+      "events": [
+        {
+          "position": 1,
+          "old_base": "C",
+          "new_base": "T",
+          "stop_codon": "TAG",
+          "substitution_class": "transition",
+          "weight": 2
+        }
+      ],
+      "no_stop_after": [],
+      "event_not_applicable": []
+    },
+    {
+      "summary": {
+        "gene": "BRCA1",
+        "hgvs_c": "c.4327C>T",
+        "protein_change": "p.Arg1443Ter",
+        "original_codon": "CGA",
+        "new_codon": "TGA",
+        "condition": "Breast-ovarian cancer familial 1",
+        "source": "ClinVar NM_007294.4",
+        "codon_evidence": "ClinVar 기타명 CGA>TGA",
+        "amino_acid": "R",
+        "substitution_class": "cpg_transition",
+        "substitution_weight": 10,
+        "original_codon_risk": 1,
+        "original_weighted_risk": 10,
+        "min_risk_among_synonymous": 0,
+        "min_weighted_among_synonymous": 0,
+        "safer_codon_examples": "AGG; CGC; CGG; CGT",
+        "avoidable_by_codon_choice": "yes"
+      },
+      "risk_rows": [
+        {
+          "amino_acid": "R",
+          "codon": "AGA",
+          "nonsense_risk": 1,
+          "weighted_nonsense_risk": 1,
+          "is_min_risk_for_aa": false,
+          "is_min_weighted_for_aa": false,
+          "nonsense_events": "1번째 A>T → TGA (transversion, 가중치 1)",
+          "relative_frequency": 0.21
+        },
+        {
+          "amino_acid": "R",
+          "codon": "AGG",
+          "nonsense_risk": 0,
+          "weighted_nonsense_risk": 0,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "",
+          "relative_frequency": 0.21
+        },
+        {
+          "amino_acid": "R",
+          "codon": "CGA",
+          "nonsense_risk": 1,
+          "weighted_nonsense_risk": 10,
+          "is_min_risk_for_aa": false,
+          "is_min_weighted_for_aa": false,
+          "nonsense_events": "1번째 C>T → TGA (cpg_transition, 가중치 10)",
+          "relative_frequency": 0.11
+        },
+        {
+          "amino_acid": "R",
+          "codon": "CGC",
+          "nonsense_risk": 0,
+          "weighted_nonsense_risk": 0,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "",
+          "relative_frequency": 0.18
+        },
+        {
+          "amino_acid": "R",
+          "codon": "CGG",
+          "nonsense_risk": 0,
+          "weighted_nonsense_risk": 0,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "",
+          "relative_frequency": 0.2
+        },
+        {
+          "amino_acid": "R",
+          "codon": "CGT",
+          "nonsense_risk": 0,
+          "weighted_nonsense_risk": 0,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "",
+          "relative_frequency": 0.08
+        }
+      ],
+      "position": 1,
+      "old_base": "C",
+      "new_base": "T",
+      "new_codon": "TGA",
+      "substitution_class": "cpg_transition",
+      "events": [
+        {
+          "position": 1,
+          "old_base": "C",
+          "new_base": "T",
+          "stop_codon": "TGA",
+          "substitution_class": "cpg_transition",
+          "weight": 10
+        }
+      ],
+      "no_stop_after": [
+        "CGC",
+        "CGG",
+        "CGT"
+      ],
+      "event_not_applicable": [
+        "AGA",
+        "AGG"
+      ]
+    },
+    {
+      "summary": {
+        "gene": "BRCA1",
+        "hgvs_c": "c.5251C>T",
+        "protein_change": "p.Arg1751Ter",
+        "original_codon": "CGA",
+        "new_codon": "TGA",
+        "condition": "Hereditary breast ovarian cancer syndrome",
+        "source": "ClinVar NM_007294.4",
+        "codon_evidence": "유전암호표상 유일 해",
+        "amino_acid": "R",
+        "substitution_class": "cpg_transition",
+        "substitution_weight": 10,
+        "original_codon_risk": 1,
+        "original_weighted_risk": 10,
+        "min_risk_among_synonymous": 0,
+        "min_weighted_among_synonymous": 0,
+        "safer_codon_examples": "AGG; CGC; CGG; CGT",
+        "avoidable_by_codon_choice": "yes"
+      },
+      "risk_rows": [
+        {
+          "amino_acid": "R",
+          "codon": "AGA",
+          "nonsense_risk": 1,
+          "weighted_nonsense_risk": 1,
+          "is_min_risk_for_aa": false,
+          "is_min_weighted_for_aa": false,
+          "nonsense_events": "1번째 A>T → TGA (transversion, 가중치 1)",
+          "relative_frequency": 0.21
+        },
+        {
+          "amino_acid": "R",
+          "codon": "AGG",
+          "nonsense_risk": 0,
+          "weighted_nonsense_risk": 0,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "",
+          "relative_frequency": 0.21
+        },
+        {
+          "amino_acid": "R",
+          "codon": "CGA",
+          "nonsense_risk": 1,
+          "weighted_nonsense_risk": 10,
+          "is_min_risk_for_aa": false,
+          "is_min_weighted_for_aa": false,
+          "nonsense_events": "1번째 C>T → TGA (cpg_transition, 가중치 10)",
+          "relative_frequency": 0.11
+        },
+        {
+          "amino_acid": "R",
+          "codon": "CGC",
+          "nonsense_risk": 0,
+          "weighted_nonsense_risk": 0,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "",
+          "relative_frequency": 0.18
+        },
+        {
+          "amino_acid": "R",
+          "codon": "CGG",
+          "nonsense_risk": 0,
+          "weighted_nonsense_risk": 0,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "",
+          "relative_frequency": 0.2
+        },
+        {
+          "amino_acid": "R",
+          "codon": "CGT",
+          "nonsense_risk": 0,
+          "weighted_nonsense_risk": 0,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "",
+          "relative_frequency": 0.08
+        }
+      ],
+      "position": 1,
+      "old_base": "C",
+      "new_base": "T",
+      "new_codon": "TGA",
+      "substitution_class": "cpg_transition",
+      "events": [
+        {
+          "position": 1,
+          "old_base": "C",
+          "new_base": "T",
+          "stop_codon": "TGA",
+          "substitution_class": "cpg_transition",
+          "weight": 10
+        }
+      ],
+      "no_stop_after": [
+        "CGC",
+        "CGG",
+        "CGT"
+      ],
+      "event_not_applicable": [
+        "AGA",
+        "AGG"
+      ]
+    },
+    {
+      "summary": {
+        "gene": "BRCA1",
+        "hgvs_c": "c.3282T>G",
+        "protein_change": "p.Tyr1094Ter",
+        "original_codon": "TAT",
+        "new_codon": "TAG",
+        "condition": "Hereditary cancer-predisposing syndrome",
+        "source": "ClinVar NM_007294.4",
+        "codon_evidence": "유전암호표상 유일 해",
+        "amino_acid": "Y",
+        "substitution_class": "transversion",
+        "substitution_weight": 1,
+        "original_codon_risk": 2,
+        "original_weighted_risk": 2,
+        "min_risk_among_synonymous": 2,
+        "min_weighted_among_synonymous": 2,
+        "safer_codon_examples": "",
+        "avoidable_by_codon_choice": "no"
+      },
+      "risk_rows": [
+        {
+          "amino_acid": "Y",
+          "codon": "TAC",
+          "nonsense_risk": 2,
+          "weighted_nonsense_risk": 2,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "3번째 C>A → TAA (transversion, 가중치 1) | 3번째 C>G → TAG (transversion, 가중치 1)",
+          "relative_frequency": 0.56
+        },
+        {
+          "amino_acid": "Y",
+          "codon": "TAT",
+          "nonsense_risk": 2,
+          "weighted_nonsense_risk": 2,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "3번째 T>A → TAA (transversion, 가중치 1) | 3번째 T>G → TAG (transversion, 가중치 1)",
+          "relative_frequency": 0.44
+        }
+      ],
+      "position": 3,
+      "old_base": "T",
+      "new_base": "G",
+      "new_codon": "TAG",
+      "substitution_class": "transversion",
+      "events": [
+        {
+          "position": 3,
+          "old_base": "T",
+          "new_base": "A",
+          "stop_codon": "TAA",
+          "substitution_class": "transversion",
+          "weight": 1
+        },
+        {
+          "position": 3,
+          "old_base": "T",
+          "new_base": "G",
+          "stop_codon": "TAG",
+          "substitution_class": "transversion",
+          "weight": 1
+        }
+      ],
+      "no_stop_after": [],
+      "event_not_applicable": [
+        "TAC"
+      ]
+    },
+    {
+      "summary": {
+        "gene": "NF1",
+        "hgvs_c": "c.5902C>T",
+        "protein_change": "p.Arg1968Ter",
+        "original_codon": "CGA",
+        "new_codon": "TGA",
+        "condition": "Neurofibromatosis type 1",
+        "source": "ClinVar NM_001042492.3",
+        "codon_evidence": "유전암호표상 유일 해",
+        "amino_acid": "R",
+        "substitution_class": "cpg_transition",
+        "substitution_weight": 10,
+        "original_codon_risk": 1,
+        "original_weighted_risk": 10,
+        "min_risk_among_synonymous": 0,
+        "min_weighted_among_synonymous": 0,
+        "safer_codon_examples": "AGG; CGC; CGG; CGT",
+        "avoidable_by_codon_choice": "yes"
+      },
+      "risk_rows": [
+        {
+          "amino_acid": "R",
+          "codon": "AGA",
+          "nonsense_risk": 1,
+          "weighted_nonsense_risk": 1,
+          "is_min_risk_for_aa": false,
+          "is_min_weighted_for_aa": false,
+          "nonsense_events": "1번째 A>T → TGA (transversion, 가중치 1)",
+          "relative_frequency": 0.21
+        },
+        {
+          "amino_acid": "R",
+          "codon": "AGG",
+          "nonsense_risk": 0,
+          "weighted_nonsense_risk": 0,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "",
+          "relative_frequency": 0.21
+        },
+        {
+          "amino_acid": "R",
+          "codon": "CGA",
+          "nonsense_risk": 1,
+          "weighted_nonsense_risk": 10,
+          "is_min_risk_for_aa": false,
+          "is_min_weighted_for_aa": false,
+          "nonsense_events": "1번째 C>T → TGA (cpg_transition, 가중치 10)",
+          "relative_frequency": 0.11
+        },
+        {
+          "amino_acid": "R",
+          "codon": "CGC",
+          "nonsense_risk": 0,
+          "weighted_nonsense_risk": 0,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "",
+          "relative_frequency": 0.18
+        },
+        {
+          "amino_acid": "R",
+          "codon": "CGG",
+          "nonsense_risk": 0,
+          "weighted_nonsense_risk": 0,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "",
+          "relative_frequency": 0.2
+        },
+        {
+          "amino_acid": "R",
+          "codon": "CGT",
+          "nonsense_risk": 0,
+          "weighted_nonsense_risk": 0,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "",
+          "relative_frequency": 0.08
+        }
+      ],
+      "position": 1,
+      "old_base": "C",
+      "new_base": "T",
+      "new_codon": "TGA",
+      "substitution_class": "cpg_transition",
+      "events": [
+        {
+          "position": 1,
+          "old_base": "C",
+          "new_base": "T",
+          "stop_codon": "TGA",
+          "substitution_class": "cpg_transition",
+          "weight": 10
+        }
+      ],
+      "no_stop_after": [
+        "CGC",
+        "CGG",
+        "CGT"
+      ],
+      "event_not_applicable": [
+        "AGA",
+        "AGG"
+      ]
+    },
+    {
+      "summary": {
+        "gene": "NF1",
+        "hgvs_c": "c.2446C>T",
+        "protein_change": "p.Arg816Ter",
+        "original_codon": "CGA",
+        "new_codon": "TGA",
+        "condition": "Neurofibromatosis type 1",
+        "source": "ClinVar NM_001042492.3",
+        "codon_evidence": "유전암호표상 유일 해",
+        "amino_acid": "R",
+        "substitution_class": "cpg_transition",
+        "substitution_weight": 10,
+        "original_codon_risk": 1,
+        "original_weighted_risk": 10,
+        "min_risk_among_synonymous": 0,
+        "min_weighted_among_synonymous": 0,
+        "safer_codon_examples": "AGG; CGC; CGG; CGT",
+        "avoidable_by_codon_choice": "yes"
+      },
+      "risk_rows": [
+        {
+          "amino_acid": "R",
+          "codon": "AGA",
+          "nonsense_risk": 1,
+          "weighted_nonsense_risk": 1,
+          "is_min_risk_for_aa": false,
+          "is_min_weighted_for_aa": false,
+          "nonsense_events": "1번째 A>T → TGA (transversion, 가중치 1)",
+          "relative_frequency": 0.21
+        },
+        {
+          "amino_acid": "R",
+          "codon": "AGG",
+          "nonsense_risk": 0,
+          "weighted_nonsense_risk": 0,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "",
+          "relative_frequency": 0.21
+        },
+        {
+          "amino_acid": "R",
+          "codon": "CGA",
+          "nonsense_risk": 1,
+          "weighted_nonsense_risk": 10,
+          "is_min_risk_for_aa": false,
+          "is_min_weighted_for_aa": false,
+          "nonsense_events": "1번째 C>T → TGA (cpg_transition, 가중치 10)",
+          "relative_frequency": 0.11
+        },
+        {
+          "amino_acid": "R",
+          "codon": "CGC",
+          "nonsense_risk": 0,
+          "weighted_nonsense_risk": 0,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "",
+          "relative_frequency": 0.18
+        },
+        {
+          "amino_acid": "R",
+          "codon": "CGG",
+          "nonsense_risk": 0,
+          "weighted_nonsense_risk": 0,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "",
+          "relative_frequency": 0.2
+        },
+        {
+          "amino_acid": "R",
+          "codon": "CGT",
+          "nonsense_risk": 0,
+          "weighted_nonsense_risk": 0,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "",
+          "relative_frequency": 0.08
+        }
+      ],
+      "position": 1,
+      "old_base": "C",
+      "new_base": "T",
+      "new_codon": "TGA",
+      "substitution_class": "cpg_transition",
+      "events": [
+        {
+          "position": 1,
+          "old_base": "C",
+          "new_base": "T",
+          "stop_codon": "TGA",
+          "substitution_class": "cpg_transition",
+          "weight": 10
+        }
+      ],
+      "no_stop_after": [
+        "CGC",
+        "CGG",
+        "CGT"
+      ],
+      "event_not_applicable": [
+        "AGA",
+        "AGG"
+      ]
+    },
+    {
+      "summary": {
+        "gene": "NF1",
+        "hgvs_c": "c.4600C>T",
+        "protein_change": "p.Arg1534Ter",
+        "original_codon": "CGA",
+        "new_codon": "TGA",
+        "condition": "Neurofibromatosis type 1",
+        "source": "ClinVar NM_001042492.3",
+        "codon_evidence": "유전암호표상 유일 해",
+        "amino_acid": "R",
+        "substitution_class": "cpg_transition",
+        "substitution_weight": 10,
+        "original_codon_risk": 1,
+        "original_weighted_risk": 10,
+        "min_risk_among_synonymous": 0,
+        "min_weighted_among_synonymous": 0,
+        "safer_codon_examples": "AGG; CGC; CGG; CGT",
+        "avoidable_by_codon_choice": "yes"
+      },
+      "risk_rows": [
+        {
+          "amino_acid": "R",
+          "codon": "AGA",
+          "nonsense_risk": 1,
+          "weighted_nonsense_risk": 1,
+          "is_min_risk_for_aa": false,
+          "is_min_weighted_for_aa": false,
+          "nonsense_events": "1번째 A>T → TGA (transversion, 가중치 1)",
+          "relative_frequency": 0.21
+        },
+        {
+          "amino_acid": "R",
+          "codon": "AGG",
+          "nonsense_risk": 0,
+          "weighted_nonsense_risk": 0,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "",
+          "relative_frequency": 0.21
+        },
+        {
+          "amino_acid": "R",
+          "codon": "CGA",
+          "nonsense_risk": 1,
+          "weighted_nonsense_risk": 10,
+          "is_min_risk_for_aa": false,
+          "is_min_weighted_for_aa": false,
+          "nonsense_events": "1번째 C>T → TGA (cpg_transition, 가중치 10)",
+          "relative_frequency": 0.11
+        },
+        {
+          "amino_acid": "R",
+          "codon": "CGC",
+          "nonsense_risk": 0,
+          "weighted_nonsense_risk": 0,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "",
+          "relative_frequency": 0.18
+        },
+        {
+          "amino_acid": "R",
+          "codon": "CGG",
+          "nonsense_risk": 0,
+          "weighted_nonsense_risk": 0,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "",
+          "relative_frequency": 0.2
+        },
+        {
+          "amino_acid": "R",
+          "codon": "CGT",
+          "nonsense_risk": 0,
+          "weighted_nonsense_risk": 0,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "",
+          "relative_frequency": 0.08
+        }
+      ],
+      "position": 1,
+      "old_base": "C",
+      "new_base": "T",
+      "new_codon": "TGA",
+      "substitution_class": "cpg_transition",
+      "events": [
+        {
+          "position": 1,
+          "old_base": "C",
+          "new_base": "T",
+          "stop_codon": "TGA",
+          "substitution_class": "cpg_transition",
+          "weight": 10
+        }
+      ],
+      "no_stop_after": [
+        "CGC",
+        "CGG",
+        "CGT"
+      ],
+      "event_not_applicable": [
+        "AGA",
+        "AGG"
+      ]
+    },
+    {
+      "summary": {
+        "gene": "TGFBR2",
+        "hgvs_c": "c.1489C>T",
+        "protein_change": "p.Arg497Ter",
+        "original_codon": "CGA",
+        "new_codon": "TGA",
+        "condition": "not specified",
+        "source": "ClinVar NM_003242.6",
+        "codon_evidence": "유전암호표상 유일 해",
+        "amino_acid": "R",
+        "substitution_class": "cpg_transition",
+        "substitution_weight": 10,
+        "original_codon_risk": 1,
+        "original_weighted_risk": 10,
+        "min_risk_among_synonymous": 0,
+        "min_weighted_among_synonymous": 0,
+        "safer_codon_examples": "AGG; CGC; CGG; CGT",
+        "avoidable_by_codon_choice": "yes"
+      },
+      "risk_rows": [
+        {
+          "amino_acid": "R",
+          "codon": "AGA",
+          "nonsense_risk": 1,
+          "weighted_nonsense_risk": 1,
+          "is_min_risk_for_aa": false,
+          "is_min_weighted_for_aa": false,
+          "nonsense_events": "1번째 A>T → TGA (transversion, 가중치 1)",
+          "relative_frequency": 0.21
+        },
+        {
+          "amino_acid": "R",
+          "codon": "AGG",
+          "nonsense_risk": 0,
+          "weighted_nonsense_risk": 0,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "",
+          "relative_frequency": 0.21
+        },
+        {
+          "amino_acid": "R",
+          "codon": "CGA",
+          "nonsense_risk": 1,
+          "weighted_nonsense_risk": 10,
+          "is_min_risk_for_aa": false,
+          "is_min_weighted_for_aa": false,
+          "nonsense_events": "1번째 C>T → TGA (cpg_transition, 가중치 10)",
+          "relative_frequency": 0.11
+        },
+        {
+          "amino_acid": "R",
+          "codon": "CGC",
+          "nonsense_risk": 0,
+          "weighted_nonsense_risk": 0,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "",
+          "relative_frequency": 0.18
+        },
+        {
+          "amino_acid": "R",
+          "codon": "CGG",
+          "nonsense_risk": 0,
+          "weighted_nonsense_risk": 0,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "",
+          "relative_frequency": 0.2
+        },
+        {
+          "amino_acid": "R",
+          "codon": "CGT",
+          "nonsense_risk": 0,
+          "weighted_nonsense_risk": 0,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "",
+          "relative_frequency": 0.08
+        }
+      ],
+      "position": 1,
+      "old_base": "C",
+      "new_base": "T",
+      "new_codon": "TGA",
+      "substitution_class": "cpg_transition",
+      "events": [
+        {
+          "position": 1,
+          "old_base": "C",
+          "new_base": "T",
+          "stop_codon": "TGA",
+          "substitution_class": "cpg_transition",
+          "weight": 10
+        }
+      ],
+      "no_stop_after": [
+        "CGC",
+        "CGG",
+        "CGT"
+      ],
+      "event_not_applicable": [
+        "AGA",
+        "AGG"
+      ]
+    },
+    {
+      "summary": {
+        "gene": "DMD",
+        "hgvs_c": "c.8038C>T",
+        "protein_change": "p.Arg2680Ter",
+        "original_codon": "CGA",
+        "new_codon": "TGA",
+        "condition": "Duchenne muscular dystrophy",
+        "source": "ClinVar NM_004006.3",
+        "codon_evidence": "유전암호표상 유일 해",
+        "amino_acid": "R",
+        "substitution_class": "cpg_transition",
+        "substitution_weight": 10,
+        "original_codon_risk": 1,
+        "original_weighted_risk": 10,
+        "min_risk_among_synonymous": 0,
+        "min_weighted_among_synonymous": 0,
+        "safer_codon_examples": "AGG; CGC; CGG; CGT",
+        "avoidable_by_codon_choice": "yes"
+      },
+      "risk_rows": [
+        {
+          "amino_acid": "R",
+          "codon": "AGA",
+          "nonsense_risk": 1,
+          "weighted_nonsense_risk": 1,
+          "is_min_risk_for_aa": false,
+          "is_min_weighted_for_aa": false,
+          "nonsense_events": "1번째 A>T → TGA (transversion, 가중치 1)",
+          "relative_frequency": 0.21
+        },
+        {
+          "amino_acid": "R",
+          "codon": "AGG",
+          "nonsense_risk": 0,
+          "weighted_nonsense_risk": 0,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "",
+          "relative_frequency": 0.21
+        },
+        {
+          "amino_acid": "R",
+          "codon": "CGA",
+          "nonsense_risk": 1,
+          "weighted_nonsense_risk": 10,
+          "is_min_risk_for_aa": false,
+          "is_min_weighted_for_aa": false,
+          "nonsense_events": "1번째 C>T → TGA (cpg_transition, 가중치 10)",
+          "relative_frequency": 0.11
+        },
+        {
+          "amino_acid": "R",
+          "codon": "CGC",
+          "nonsense_risk": 0,
+          "weighted_nonsense_risk": 0,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "",
+          "relative_frequency": 0.18
+        },
+        {
+          "amino_acid": "R",
+          "codon": "CGG",
+          "nonsense_risk": 0,
+          "weighted_nonsense_risk": 0,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "",
+          "relative_frequency": 0.2
+        },
+        {
+          "amino_acid": "R",
+          "codon": "CGT",
+          "nonsense_risk": 0,
+          "weighted_nonsense_risk": 0,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "",
+          "relative_frequency": 0.08
+        }
+      ],
+      "position": 1,
+      "old_base": "C",
+      "new_base": "T",
+      "new_codon": "TGA",
+      "substitution_class": "cpg_transition",
+      "events": [
+        {
+          "position": 1,
+          "old_base": "C",
+          "new_base": "T",
+          "stop_codon": "TGA",
+          "substitution_class": "cpg_transition",
+          "weight": 10
+        }
+      ],
+      "no_stop_after": [
+        "CGC",
+        "CGG",
+        "CGT"
+      ],
+      "event_not_applicable": [
+        "AGA",
+        "AGG"
+      ]
+    },
+    {
+      "summary": {
+        "gene": "DMD",
+        "hgvs_c": "c.8713C>T",
+        "protein_change": "p.Arg2905Ter",
+        "original_codon": "CGA",
+        "new_codon": "TGA",
+        "condition": "not specified",
+        "source": "ClinVar NM_004006.3",
+        "codon_evidence": "유전암호표상 유일 해",
+        "amino_acid": "R",
+        "substitution_class": "cpg_transition",
+        "substitution_weight": 10,
+        "original_codon_risk": 1,
+        "original_weighted_risk": 10,
+        "min_risk_among_synonymous": 0,
+        "min_weighted_among_synonymous": 0,
+        "safer_codon_examples": "AGG; CGC; CGG; CGT",
+        "avoidable_by_codon_choice": "yes"
+      },
+      "risk_rows": [
+        {
+          "amino_acid": "R",
+          "codon": "AGA",
+          "nonsense_risk": 1,
+          "weighted_nonsense_risk": 1,
+          "is_min_risk_for_aa": false,
+          "is_min_weighted_for_aa": false,
+          "nonsense_events": "1번째 A>T → TGA (transversion, 가중치 1)",
+          "relative_frequency": 0.21
+        },
+        {
+          "amino_acid": "R",
+          "codon": "AGG",
+          "nonsense_risk": 0,
+          "weighted_nonsense_risk": 0,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "",
+          "relative_frequency": 0.21
+        },
+        {
+          "amino_acid": "R",
+          "codon": "CGA",
+          "nonsense_risk": 1,
+          "weighted_nonsense_risk": 10,
+          "is_min_risk_for_aa": false,
+          "is_min_weighted_for_aa": false,
+          "nonsense_events": "1번째 C>T → TGA (cpg_transition, 가중치 10)",
+          "relative_frequency": 0.11
+        },
+        {
+          "amino_acid": "R",
+          "codon": "CGC",
+          "nonsense_risk": 0,
+          "weighted_nonsense_risk": 0,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "",
+          "relative_frequency": 0.18
+        },
+        {
+          "amino_acid": "R",
+          "codon": "CGG",
+          "nonsense_risk": 0,
+          "weighted_nonsense_risk": 0,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "",
+          "relative_frequency": 0.2
+        },
+        {
+          "amino_acid": "R",
+          "codon": "CGT",
+          "nonsense_risk": 0,
+          "weighted_nonsense_risk": 0,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "",
+          "relative_frequency": 0.08
+        }
+      ],
+      "position": 1,
+      "old_base": "C",
+      "new_base": "T",
+      "new_codon": "TGA",
+      "substitution_class": "cpg_transition",
+      "events": [
+        {
+          "position": 1,
+          "old_base": "C",
+          "new_base": "T",
+          "stop_codon": "TGA",
+          "substitution_class": "cpg_transition",
+          "weight": 10
+        }
+      ],
+      "no_stop_after": [
+        "CGC",
+        "CGG",
+        "CGT"
+      ],
+      "event_not_applicable": [
+        "AGA",
+        "AGG"
+      ]
+    },
+    {
+      "summary": {
+        "gene": "DMD",
+        "hgvs_c": "c.3189G>A",
+        "protein_change": "p.Trp1063Ter",
+        "original_codon": "TGG",
+        "new_codon": "TGA",
+        "condition": "not specified",
+        "source": "ClinVar NM_004006.3",
+        "codon_evidence": "유전암호표상 유일 해",
+        "amino_acid": "W",
+        "substitution_class": "transition",
+        "substitution_weight": 2,
+        "original_codon_risk": 2,
+        "original_weighted_risk": 4,
+        "min_risk_among_synonymous": 2,
+        "min_weighted_among_synonymous": 4,
+        "safer_codon_examples": "",
+        "avoidable_by_codon_choice": "no"
+      },
+      "risk_rows": [
+        {
+          "amino_acid": "W",
+          "codon": "TGG",
+          "nonsense_risk": 2,
+          "weighted_nonsense_risk": 4,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "2번째 G>A → TAG (transition, 가중치 2) | 3번째 G>A → TGA (transition, 가중치 2)",
+          "relative_frequency": 1.0
+        }
+      ],
+      "position": 3,
+      "old_base": "G",
+      "new_base": "A",
+      "new_codon": "TGA",
+      "substitution_class": "transition",
+      "events": [
+        {
+          "position": 2,
+          "old_base": "G",
+          "new_base": "A",
+          "stop_codon": "TAG",
+          "substitution_class": "transition",
+          "weight": 2
+        },
+        {
+          "position": 3,
+          "old_base": "G",
+          "new_base": "A",
+          "stop_codon": "TGA",
+          "substitution_class": "transition",
+          "weight": 2
+        }
+      ],
+      "no_stop_after": [],
+      "event_not_applicable": []
+    },
+    {
+      "summary": {
+        "gene": "ATM",
+        "hgvs_c": "c.5932G>T",
+        "protein_change": "p.Glu1978Ter",
+        "original_codon": "GAA",
+        "new_codon": "TAA",
+        "condition": "not specified",
+        "source": "ClinVar NM_000051.4",
+        "codon_evidence": "ClinVar 기타명 GAA>TAA",
+        "amino_acid": "E",
+        "substitution_class": "transversion",
+        "substitution_weight": 1,
+        "original_codon_risk": 1,
+        "original_weighted_risk": 1,
+        "min_risk_among_synonymous": 1,
+        "min_weighted_among_synonymous": 1,
+        "safer_codon_examples": "",
+        "avoidable_by_codon_choice": "no"
+      },
+      "risk_rows": [
+        {
+          "amino_acid": "E",
+          "codon": "GAA",
+          "nonsense_risk": 1,
+          "weighted_nonsense_risk": 1,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "1번째 G>T → TAA (transversion, 가중치 1)",
+          "relative_frequency": 0.42
+        },
+        {
+          "amino_acid": "E",
+          "codon": "GAG",
+          "nonsense_risk": 1,
+          "weighted_nonsense_risk": 1,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "1번째 G>T → TAG (transversion, 가중치 1)",
+          "relative_frequency": 0.58
+        }
+      ],
+      "position": 1,
+      "old_base": "G",
+      "new_base": "T",
+      "new_codon": "TAA",
+      "substitution_class": "transversion",
+      "events": [
+        {
+          "position": 1,
+          "old_base": "G",
+          "new_base": "T",
+          "stop_codon": "TAA",
+          "substitution_class": "transversion",
+          "weight": 1
+        }
+      ],
+      "no_stop_after": [],
+      "event_not_applicable": []
+    },
+    {
+      "summary": {
+        "gene": "NBN",
+        "hgvs_c": "c.1502G>A",
+        "protein_change": "p.Trp501Ter",
+        "original_codon": "TGG",
+        "new_codon": "TAG",
+        "condition": "not specified",
+        "source": "ClinVar NM_002485.5",
+        "codon_evidence": "유전암호표상 유일 해",
+        "amino_acid": "W",
+        "substitution_class": "transition",
+        "substitution_weight": 2,
+        "original_codon_risk": 2,
+        "original_weighted_risk": 4,
+        "min_risk_among_synonymous": 2,
+        "min_weighted_among_synonymous": 4,
+        "safer_codon_examples": "",
+        "avoidable_by_codon_choice": "no"
+      },
+      "risk_rows": [
+        {
+          "amino_acid": "W",
+          "codon": "TGG",
+          "nonsense_risk": 2,
+          "weighted_nonsense_risk": 4,
+          "is_min_risk_for_aa": true,
+          "is_min_weighted_for_aa": true,
+          "nonsense_events": "2번째 G>A → TAG (transition, 가중치 2) | 3번째 G>A → TGA (transition, 가중치 2)",
+          "relative_frequency": 1.0
+        }
+      ],
+      "position": 2,
+      "old_base": "G",
+      "new_base": "A",
+      "new_codon": "TAG",
+      "substitution_class": "transition",
+      "events": [
+        {
+          "position": 2,
+          "old_base": "G",
+          "new_base": "A",
+          "stop_codon": "TAG",
+          "substitution_class": "transition",
+          "weight": 2
+        },
+        {
+          "position": 3,
+          "old_base": "G",
+          "new_base": "A",
+          "stop_codon": "TGA",
+          "substitution_class": "transition",
+          "weight": 2
+        }
+      ],
       "no_stop_after": [],
       "event_not_applicable": []
     }
-  ]
+  ],
+  "variant_spectrum": [
+    {
+      "substitution": "CGA>TGA",
+      "amino_acid": "R",
+      "substitution_class": "cpg_transition",
+      "weight": 10,
+      "observed_variants": 10,
+      "observed_share": 0.5
+    },
+    {
+      "substitution": "CAG>TAG",
+      "amino_acid": "Q",
+      "substitution_class": "transition",
+      "weight": 2,
+      "observed_variants": 2,
+      "observed_share": 0.1
+    },
+    {
+      "substitution": "TGG>TAG",
+      "amino_acid": "W",
+      "substitution_class": "transition",
+      "weight": 2,
+      "observed_variants": 2,
+      "observed_share": 0.1
+    },
+    {
+      "substitution": "TGG>TGA",
+      "amino_acid": "W",
+      "substitution_class": "transition",
+      "weight": 2,
+      "observed_variants": 2,
+      "observed_share": 0.1
+    },
+    {
+      "substitution": "GAA>TAA",
+      "amino_acid": "E",
+      "substitution_class": "transversion",
+      "weight": 1,
+      "observed_variants": 1,
+      "observed_share": 0.05
+    },
+    {
+      "substitution": "GGA>TGA",
+      "amino_acid": "G",
+      "substitution_class": "transversion",
+      "weight": 1,
+      "observed_variants": 1,
+      "observed_share": 0.05
+    },
+    {
+      "substitution": "TAT>TAG",
+      "amino_acid": "Y",
+      "substitution_class": "transversion",
+      "weight": 1,
+      "observed_variants": 1,
+      "observed_share": 0.05
+    },
+    {
+      "substitution": "TCA>TGA",
+      "amino_acid": "S",
+      "substitution_class": "transversion",
+      "weight": 1,
+      "observed_variants": 1,
+      "observed_share": 0.05
+    }
+  ],
+  "comparison": [
+    {
+      "item": "TGA",
+      "kind": "stop_codon",
+      "uniform_percent": 34.8,
+      "weighted_percent": 50.0,
+      "published_percent": 38.5,
+      "source": "Mort et al. 2008, Human Mutation 29(8):1037-1047"
+    },
+    {
+      "item": "TAG",
+      "kind": "stop_codon",
+      "uniform_percent": 34.8,
+      "weighted_percent": 27.8,
+      "published_percent": 40.4,
+      "source": "Mort et al. 2008, Human Mutation 29(8):1037-1047"
+    },
+    {
+      "item": "TAA",
+      "kind": "stop_codon",
+      "uniform_percent": 30.4,
+      "weighted_percent": 22.2,
+      "published_percent": 21.1,
+      "source": "Mort et al. 2008, Human Mutation 29(8):1037-1047"
+    },
+    {
+      "item": "CGA>TGA",
+      "kind": "substitution",
+      "uniform_percent": 4.3,
+      "weighted_percent": 27.8,
+      "published_percent": 21.0,
+      "source": "Mort et al. 2008, Human Mutation 29(8):1037-1047"
+    },
+    {
+      "item": "CAG>TAG",
+      "kind": "substitution",
+      "uniform_percent": 4.3,
+      "weighted_percent": 5.6,
+      "published_percent": 19.0,
+      "source": "Mort et al. 2008, Human Mutation 29(8):1037-1047"
+    }
+  ],
+  "weights": [
+    {
+      "substitution_class": "cpg_transition",
+      "weight": "10",
+      "description": "메틸화된 CpG의 C>T 또는 G>A 전이",
+      "evidence": "Agarwal & Przeworski 2021 eLife: 메틸화 CpG는 세대·자리당 약 1e-7, 대부분의 다른 치환 유형은 1e-8~1e-9"
+    },
+    {
+      "substitution_class": "transition",
+      "weight": "2",
+      "description": "CpG가 아닌 자리의 A<->G, C<->T 전이",
+      "evidence": "사람 생식세포 전이/전환비(Ti/Tv)가 약 2"
+    },
+    {
+      "substitution_class": "transversion",
+      "weight": "1",
+      "description": "그 밖의 모든 단일 염기 치환 (기준값 1)",
+      "evidence": "기준값"
+    }
+  ],
+  "facts": {
+    "sense_codons_reaching_stop": 18,
+    "distinct_substitutions": 23,
+    "class_counts": {
+      "transversion": 18,
+      "transition": 4,
+      "cpg_transition": 1
+    },
+    "highest_weighted_codon": "CGA",
+    "highest_weighted_risk": 10,
+    "stop_codon_counts": {
+      "TAA": 7,
+      "TAG": 8,
+      "TGA": 8
+    }
+  }
 }

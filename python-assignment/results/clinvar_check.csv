@@ -1,9 +1,21 @@
-gene,hgvs_c,protein_change,original_codon,amino_acid,original_codon_risk,min_risk_among_synonymous,safer_codon_examples,avoidable_by_codon_choice,condition,source
-CFTR,c.1624G>T,p.Gly542Ter,GGA,G,1,0,GGC; GGG; GGT,yes,Cystic fibrosis,ClinVar NM_000492.4
-CFTR,c.1657C>T,p.Arg553Ter,CGA,R,1,0,AGG; CGC; CGG; CGT,yes,Cystic fibrosis,ClinVar NM_000492.4
-CFTR,c.3484C>T,p.Arg1162Ter,CGA,R,1,0,AGG; CGC; CGG; CGT,yes,Cystic fibrosis,ClinVar NM_000492.4
-CFTR,c.1397C>G,p.Ser466Ter,TCA,S,2,0,AGC; AGT; TCC; TCG; TCT,yes,Cystic fibrosis,ClinVar NM_000492.4
-CFTR,c.3846G>A,p.Trp1282Ter,TGG,W,2,2,,no,Cystic fibrosis,ClinVar NM_000492.4
-CFTR,c.647G>A,p.Trp216Ter,TGG,W,2,2,,no,Cystic fibrosis,ClinVar NM_000492.4
-HBB,c.118C>T,p.Gln40Ter,CAG,Q,1,1,,no,Beta-zero thalassemia,ClinVar NM_000518.5
-HBB,c.394C>T,p.Gln132Ter,CAG,Q,1,1,,no,Beta thalassemia,ClinVar NM_000518.5
+gene,hgvs_c,protein_change,original_codon,new_codon,amino_acid,substitution_class,substitution_weight,original_codon_risk,original_weighted_risk,min_risk_among_synonymous,min_weighted_among_synonymous,safer_codon_examples,avoidable_by_codon_choice,condition,source,codon_evidence
+CFTR,c.1624G>T,p.Gly542Ter,GGA,TGA,G,transversion,1,1,1,0,0,GGC; GGG; GGT,yes,Cystic fibrosis,ClinVar NM_000492.4,과제 제공 데이터
+CFTR,c.1657C>T,p.Arg553Ter,CGA,TGA,R,cpg_transition,10,1,10,0,0,AGG; CGC; CGG; CGT,yes,Cystic fibrosis,ClinVar NM_000492.4,과제 제공 데이터
+CFTR,c.3484C>T,p.Arg1162Ter,CGA,TGA,R,cpg_transition,10,1,10,0,0,AGG; CGC; CGG; CGT,yes,Cystic fibrosis,ClinVar NM_000492.4,과제 제공 데이터
+CFTR,c.1397C>G,p.Ser466Ter,TCA,TGA,S,transversion,1,2,2,0,0,AGC; AGT; TCC; TCG; TCT,yes,Cystic fibrosis,ClinVar NM_000492.4,과제 제공 데이터
+CFTR,c.3846G>A,p.Trp1282Ter,TGG,TGA,W,transition,2,2,4,2,4,,no,Cystic fibrosis,ClinVar NM_000492.4,과제 제공 데이터
+CFTR,c.647G>A,p.Trp216Ter,TGG,TAG,W,transition,2,2,4,2,4,,no,Cystic fibrosis,ClinVar NM_000492.4,과제 제공 데이터
+HBB,c.118C>T,p.Gln40Ter,CAG,TAG,Q,transition,2,1,2,1,2,,no,Beta-zero thalassemia,ClinVar NM_000518.5,과제 제공 데이터
+HBB,c.394C>T,p.Gln132Ter,CAG,TAG,Q,transition,2,1,2,1,2,,no,Beta thalassemia,ClinVar NM_000518.5,과제 제공 데이터
+BRCA1,c.4327C>T,p.Arg1443Ter,CGA,TGA,R,cpg_transition,10,1,10,0,0,AGG; CGC; CGG; CGT,yes,Breast-ovarian cancer familial 1,ClinVar NM_007294.4,ClinVar 기타명 CGA>TGA
+BRCA1,c.5251C>T,p.Arg1751Ter,CGA,TGA,R,cpg_transition,10,1,10,0,0,AGG; CGC; CGG; CGT,yes,Hereditary breast ovarian cancer syndrome,ClinVar NM_007294.4,유전암호표상 유일 해
+BRCA1,c.3282T>G,p.Tyr1094Ter,TAT,TAG,Y,transversion,1,2,2,2,2,,no,Hereditary cancer-predisposing syndrome,ClinVar NM_007294.4,유전암호표상 유일 해
+NF1,c.5902C>T,p.Arg1968Ter,CGA,TGA,R,cpg_transition,10,1,10,0,0,AGG; CGC; CGG; CGT,yes,Neurofibromatosis type 1,ClinVar NM_001042492.3,유전암호표상 유일 해
+NF1,c.2446C>T,p.Arg816Ter,CGA,TGA,R,cpg_transition,10,1,10,0,0,AGG; CGC; CGG; CGT,yes,Neurofibromatosis type 1,ClinVar NM_001042492.3,유전암호표상 유일 해
+NF1,c.4600C>T,p.Arg1534Ter,CGA,TGA,R,cpg_transition,10,1,10,0,0,AGG; CGC; CGG; CGT,yes,Neurofibromatosis type 1,ClinVar NM_001042492.3,유전암호표상 유일 해
+TGFBR2,c.1489C>T,p.Arg497Ter,CGA,TGA,R,cpg_transition,10,1,10,0,0,AGG; CGC; CGG; CGT,yes,not specified,ClinVar NM_003242.6,유전암호표상 유일 해
+DMD,c.8038C>T,p.Arg2680Ter,CGA,TGA,R,cpg_transition,10,1,10,0,0,AGG; CGC; CGG; CGT,yes,Duchenne muscular dystrophy,ClinVar NM_004006.3,유전암호표상 유일 해
+DMD,c.8713C>T,p.Arg2905Ter,CGA,TGA,R,cpg_transition,10,1,10,0,0,AGG; CGC; CGG; CGT,yes,not specified,ClinVar NM_004006.3,유전암호표상 유일 해
+DMD,c.3189G>A,p.Trp1063Ter,TGG,TGA,W,transition,2,2,4,2,4,,no,not specified,ClinVar NM_004006.3,유전암호표상 유일 해
+ATM,c.5932G>T,p.Glu1978Ter,GAA,TAA,E,transversion,1,1,1,1,1,,no,not specified,ClinVar NM_000051.4,ClinVar 기타명 GAA>TAA
+NBN,c.1502G>A,p.Trp501Ter,TGG,TAG,W,transition,2,2,4,2,4,,no,not specified,ClinVar NM_002485.5,유전암호표상 유일 해

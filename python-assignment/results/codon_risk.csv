@@ -1,62 +1,62 @@
-amino_acid,codon,nonsense_risk,is_min_risk_for_aa
-A,GCA,0,True
-A,GCC,0,True
-A,GCG,0,True
-A,GCT,0,True
-C,TGC,1,True
-C,TGT,1,True
-D,GAC,0,True
-D,GAT,0,True
-E,GAA,1,True
-E,GAG,1,True
-F,TTC,0,True
-F,TTT,0,True
-G,GGA,1,False
-G,GGC,0,True
-G,GGG,0,True
-G,GGT,0,True
-H,CAC,0,True
-H,CAT,0,True
-I,ATA,0,True
-I,ATC,0,True
-I,ATT,0,True
-K,AAA,1,True
-K,AAG,1,True
-L,CTA,0,True
-L,CTC,0,True
-L,CTG,0,True
-L,CTT,0,True
-L,TTA,2,False
-L,TTG,1,False
-M,ATG,0,True
-N,AAC,0,True
-N,AAT,0,True
-P,CCA,0,True
-P,CCC,0,True
-P,CCG,0,True
-P,CCT,0,True
-Q,CAA,1,True
-Q,CAG,1,True
-R,AGA,1,False
-R,AGG,0,True
-R,CGA,1,False
-R,CGC,0,True
-R,CGG,0,True
-R,CGT,0,True
-S,AGC,0,True
-S,AGT,0,True
-S,TCA,2,False
-S,TCC,0,True
-S,TCG,1,False
-S,TCT,0,True
-T,ACA,0,True
-T,ACC,0,True
-T,ACG,0,True
-T,ACT,0,True
-V,GTA,0,True
-V,GTC,0,True
-V,GTG,0,True
-V,GTT,0,True
-W,TGG,2,True
-Y,TAC,2,True
-Y,TAT,2,True
+amino_acid,codon,nonsense_risk,weighted_nonsense_risk,relative_frequency,is_min_risk_for_aa,is_min_weighted_for_aa,nonsense_events
+A,GCA,0,0,0.23,True,True,
+A,GCC,0,0,0.4,True,True,
+A,GCG,0,0,0.11,True,True,
+A,GCT,0,0,0.27,True,True,
+C,TGC,1,1,0.54,True,True,"3번째 C>A → TGA (transversion, 가중치 1)"
+C,TGT,1,1,0.46,True,True,"3번째 T>A → TGA (transversion, 가중치 1)"
+D,GAC,0,0,0.54,True,True,
+D,GAT,0,0,0.46,True,True,
+E,GAA,1,1,0.42,True,True,"1번째 G>T → TAA (transversion, 가중치 1)"
+E,GAG,1,1,0.58,True,True,"1번째 G>T → TAG (transversion, 가중치 1)"
+F,TTC,0,0,0.54,True,True,
+F,TTT,0,0,0.46,True,True,
+G,GGA,1,1,0.25,False,False,"1번째 G>T → TGA (transversion, 가중치 1)"
+G,GGC,0,0,0.34,True,True,
+G,GGG,0,0,0.25,True,True,
+G,GGT,0,0,0.16,True,True,
+H,CAC,0,0,0.58,True,True,
+H,CAT,0,0,0.42,True,True,
+I,ATA,0,0,0.17,True,True,
+I,ATC,0,0,0.47,True,True,
+I,ATT,0,0,0.36,True,True,
+K,AAA,1,1,0.43,True,True,"1번째 A>T → TAA (transversion, 가중치 1)"
+K,AAG,1,1,0.57,True,True,"1번째 A>T → TAG (transversion, 가중치 1)"
+L,CTA,0,0,0.07,True,True,
+L,CTC,0,0,0.2,True,True,
+L,CTG,0,0,0.4,True,True,
+L,CTT,0,0,0.13,True,True,
+L,TTA,2,2,0.08,False,False,"2번째 T>A → TAA (transversion, 가중치 1) | 2번째 T>G → TGA (transversion, 가중치 1)"
+L,TTG,1,1,0.13,False,False,"2번째 T>A → TAG (transversion, 가중치 1)"
+M,ATG,0,0,1.0,True,True,
+N,AAC,0,0,0.53,True,True,
+N,AAT,0,0,0.47,True,True,
+P,CCA,0,0,0.28,True,True,
+P,CCC,0,0,0.32,True,True,
+P,CCG,0,0,0.11,True,True,
+P,CCT,0,0,0.29,True,True,
+Q,CAA,1,2,0.27,True,True,"1번째 C>T → TAA (transition, 가중치 2)"
+Q,CAG,1,2,0.73,True,True,"1번째 C>T → TAG (transition, 가중치 2)"
+R,AGA,1,1,0.21,False,False,"1번째 A>T → TGA (transversion, 가중치 1)"
+R,AGG,0,0,0.21,True,True,
+R,CGA,1,10,0.11,False,False,"1번째 C>T → TGA (cpg_transition, 가중치 10)"
+R,CGC,0,0,0.18,True,True,
+R,CGG,0,0,0.2,True,True,
+R,CGT,0,0,0.08,True,True,
+S,AGC,0,0,0.24,True,True,
+S,AGT,0,0,0.15,True,True,
+S,TCA,2,2,0.15,False,False,"2번째 C>A → TAA (transversion, 가중치 1) | 2번째 C>G → TGA (transversion, 가중치 1)"
+S,TCC,0,0,0.22,True,True,
+S,TCG,1,1,0.05,False,False,"2번째 C>A → TAG (transversion, 가중치 1)"
+S,TCT,0,0,0.19,True,True,
+T,ACA,0,0,0.28,True,True,
+T,ACC,0,0,0.36,True,True,
+T,ACG,0,0,0.11,True,True,
+T,ACT,0,0,0.25,True,True,
+V,GTA,0,0,0.12,True,True,
+V,GTC,0,0,0.24,True,True,
+V,GTG,0,0,0.46,True,True,
+V,GTT,0,0,0.18,True,True,
+W,TGG,2,4,1.0,True,True,"2번째 G>A → TAG (transition, 가중치 2) | 3번째 G>A → TGA (transition, 가중치 2)"
+Y,TAC,2,2,0.56,True,True,"3번째 C>A → TAA (transversion, 가중치 1) | 3번째 C>G → TAG (transversion, 가중치 1)"
+Y,TAT,2,2,0.44,True,True,"3번째 T>A → TAA (transversion, 가중치 1) | 3번째 T>G → TAG (transversion, 가중치 1)"

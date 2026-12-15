@@ -1,9 +1,21 @@
-gene,hgvs_c,protein_change,original_codon,new_codon,amino_acid,condition,source
-CFTR,c.1624G>T,p.Gly542Ter,GGA,TGA,G,Cystic fibrosis,ClinVar NM_000492.4
-CFTR,c.1657C>T,p.Arg553Ter,CGA,TGA,R,Cystic fibrosis,ClinVar NM_000492.4
-CFTR,c.3484C>T,p.Arg1162Ter,CGA,TGA,R,Cystic fibrosis,ClinVar NM_000492.4
-CFTR,c.1397C>G,p.Ser466Ter,TCA,TGA,S,Cystic fibrosis,ClinVar NM_000492.4
-CFTR,c.3846G>A,p.Trp1282Ter,TGG,TGA,W,Cystic fibrosis,ClinVar NM_000492.4
-CFTR,c.647G>A,p.Trp216Ter,TGG,TAG,W,Cystic fibrosis,ClinVar NM_000492.4
-HBB,c.118C>T,p.Gln40Ter,CAG,TAG,Q,Beta-zero thalassemia,ClinVar NM_000518.5
-HBB,c.394C>T,p.Gln132Ter,CAG,TAG,Q,Beta thalassemia,ClinVar NM_000518.5
+gene,hgvs_c,protein_change,original_codon,new_codon,amino_acid,condition,source,codon_evidence
+CFTR,c.1624G>T,p.Gly542Ter,GGA,TGA,G,Cystic fibrosis,ClinVar NM_000492.4,과제 제공 데이터
+CFTR,c.1657C>T,p.Arg553Ter,CGA,TGA,R,Cystic fibrosis,ClinVar NM_000492.4,과제 제공 데이터
+CFTR,c.3484C>T,p.Arg1162Ter,CGA,TGA,R,Cystic fibrosis,ClinVar NM_000492.4,과제 제공 데이터
+CFTR,c.1397C>G,p.Ser466Ter,TCA,TGA,S,Cystic fibrosis,ClinVar NM_000492.4,과제 제공 데이터
+CFTR,c.3846G>A,p.Trp1282Ter,TGG,TGA,W,Cystic fibrosis,ClinVar NM_000492.4,과제 제공 데이터
+CFTR,c.647G>A,p.Trp216Ter,TGG,TAG,W,Cystic fibrosis,ClinVar NM_000492.4,과제 제공 데이터
+HBB,c.118C>T,p.Gln40Ter,CAG,TAG,Q,Beta-zero thalassemia,ClinVar NM_000518.5,과제 제공 데이터
+HBB,c.394C>T,p.Gln132Ter,CAG,TAG,Q,Beta thalassemia,ClinVar NM_000518.5,과제 제공 데이터
+BRCA1,c.4327C>T,p.Arg1443Ter,CGA,TGA,R,Breast-ovarian cancer familial 1,ClinVar NM_007294.4,ClinVar 기타명 CGA>TGA
+BRCA1,c.5251C>T,p.Arg1751Ter,CGA,TGA,R,Hereditary breast ovarian cancer syndrome,ClinVar NM_007294.4,유전암호표상 유일 해
+BRCA1,c.3282T>G,p.Tyr1094Ter,TAT,TAG,Y,Hereditary cancer-predisposing syndrome,ClinVar NM_007294.4,유전암호표상 유일 해
+NF1,c.5902C>T,p.Arg1968Ter,CGA,TGA,R,Neurofibromatosis type 1,ClinVar NM_001042492.3,유전암호표상 유일 해
+NF1,c.2446C>T,p.Arg816Ter,CGA,TGA,R,Neurofibromatosis type 1,ClinVar NM_001042492.3,유전암호표상 유일 해
+NF1,c.4600C>T,p.Arg1534Ter,CGA,TGA,R,Neurofibromatosis type 1,ClinVar NM_001042492.3,유전암호표상 유일 해
+TGFBR2,c.1489C>T,p.Arg497Ter,CGA,TGA,R,not specified,ClinVar NM_003242.6,유전암호표상 유일 해
+DMD,c.8038C>T,p.Arg2680Ter,CGA,TGA,R,Duchenne muscular dystrophy,ClinVar NM_004006.3,유전암호표상 유일 해
+DMD,c.8713C>T,p.Arg2905Ter,CGA,TGA,R,not specified,ClinVar NM_004006.3,유전암호표상 유일 해
+DMD,c.3189G>A,p.Trp1063Ter,TGG,TGA,W,not specified,ClinVar NM_004006.3,유전암호표상 유일 해
+ATM,c.5932G>T,p.Glu1978Ter,GAA,TAA,E,not specified,ClinVar NM_000051.4,ClinVar 기타명 GAA>TAA
+NBN,c.1502G>A,p.Trp501Ter,TGG,TAG,W,not specified,ClinVar NM_002485.5,유전암호표상 유일 해

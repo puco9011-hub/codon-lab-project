@@ -20,9 +20,9 @@
 .lab-kicker { margin: 0 0 .35rem; color: #32634d; font-weight: 750; font-size: .875rem; }
 .lab-sequence { display: flex; flex-wrap: wrap; gap: .35rem; margin-top: 1rem; color: #204b3a; font-family: var(--font-mono); font-weight: 750; font-size: clamp(1rem, 2.6vw, 1.6rem); line-height: 1.25; }
 .lab-sequence span { display: inline-block; padding: .3em .43em; background: #f6f9ef; border: 1px solid #bfcebb; border-radius: .35rem; }
-.lab-recommendation dl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .6rem; padding-top: .8rem; border-top: 1px solid #bfcebb; }
+.lab-recommendation dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .7rem; padding-top: .8rem; border-top: 1px solid #bfcebb; }
 .lab-recommendation dt { font-size: .875rem; color: #374f44; word-break: keep-all; }
-.lab-recommendation dd { font-variant-numeric: tabular-nums; font-size: clamp(1.4rem, 2.8vw, 1.95rem); font-weight: 750; }
+.lab-recommendation dd { font-variant-numeric: tabular-nums; font-size: clamp(1.15rem, 2.2vw, 1.6rem); font-weight: 750; overflow-wrap: anywhere; }
 .lab-recommendation dd span { margin-left: .2em; font-size: .8rem; font-weight: 650; }
 .lab-table-wrap { max-width: 100%; margin: .85rem 0; overflow: auto; border: 1px solid var(--line); border-radius: .5rem; }
 .lab-table-wrap table { width: 100%; font-size: .875rem; border-collapse: collapse; }
@@ -48,6 +48,11 @@
 .lab-status { display: inline-block; border-radius: .3rem; padding: .16rem .45rem; font-weight: 700; }
 .lab-status.yes { color: #1b5140; background: #dfeee0; }
 .lab-status.no { color: #6e4733; background: #f4e9dc; }
+.lab-subheading { margin-top: 1.35rem; }
+.lab-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .7rem; margin: 1rem 0; padding: .9rem 1rem; background: #f1f5eb; border-radius: .55rem; }
+.lab-facts dt { font-size: .85rem; color: #374f44; word-break: keep-all; }
+.lab-facts dd { font-variant-numeric: tabular-nums; font-size: clamp(1.1rem, 2.1vw, 1.5rem); font-weight: 750; color: #204b3a; }
+.lab-facts dd span { margin-left: .22em; font-size: .78rem; font-weight: 650; color: #374f44; }
 .lab-all-codons { margin-top: .75rem; }
 .lab-all-codons summary { cursor: pointer; padding: .65rem 0; min-height: 44px; font-weight: 700; }
 .lab-all-codons .lab-table-wrap { max-height: 26rem; }
@@ -58,6 +63,7 @@
 .lab-footer span { max-width: 100%; font-weight: 500; word-break: keep-all; }
 @media (min-width: 48rem) {
   .lab-chart-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .lab-facts { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .lab-method { grid-template-columns: minmax(8rem, .35fr) 1fr; }
 }
 @media (min-width: 60rem) {
