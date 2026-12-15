@@ -1,0 +1,4 @@
+substitution_class,weight,description,evidence
+cpg_transition,10,"메틸화된 CpG의 C>T 또는 G>A 전이","Agarwal & Przeworski 2021 eLife: 메틸화 CpG는 세대·자리당 약 1e-7, 대부분의 다른 치환 유형은 1e-8~1e-9"
+transition,2,"CpG가 아닌 자리의 A<->G, C<->T 전이","사람 생식세포 전이/전환비(Ti/Tv)가 약 2"
+transversion,1,"그 밖의 모든 단일 염기 치환 (기준값 1)","기준값"
