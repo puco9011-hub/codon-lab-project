@@ -1,0 +1,9 @@
+substitution,amino_acid,substitution_class,weight,observed_variants,observed_share
+CGA>TGA,R,cpg_transition,10,10,0.5
+CAG>TAG,Q,transition,2,2,0.1
+TGG>TAG,W,transition,2,2,0.1
+TGG>TGA,W,transition,2,2,0.1
+GAA>TAA,E,transversion,1,1,0.05
+GGA>TGA,G,transversion,1,1,0.05
+TAT>TAG,Y,transversion,1,1,0.05
+TCA>TGA,S,transversion,1,1,0.05

@@ -1,0 +1,6 @@
+item,kind,uniform_percent,weighted_percent,published_percent,source
+TGA,stop_codon,34.8,50.0,38.5,"Mort et al. 2008, Human Mutation 29(8):1037-1047"
+TAG,stop_codon,34.8,27.8,40.4,"Mort et al. 2008, Human Mutation 29(8):1037-1047"
+TAA,stop_codon,30.4,22.2,21.1,"Mort et al. 2008, Human Mutation 29(8):1037-1047"
+CGA>TGA,substitution,4.3,27.8,21.0,"Mort et al. 2008, Human Mutation 29(8):1037-1047"
+CAG>TAG,substitution,4.3,5.6,19.0,"Mort et al. 2008, Human Mutation 29(8):1037-1047"
